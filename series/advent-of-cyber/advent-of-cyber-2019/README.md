@@ -1,6 +1,6 @@
 # Guia de resolução: Advent of Cyber 1 (2019)
 
-> **Este guia explica como encontrar as respostas, sem revelá-las.** [Abrir a sala no TryHackMe](https://tryhackme.com/room/25daysofchristmas). Os IPs mudam a cada implantação: substitua `<IP>` pelo endereço da Lab Machine do dia. Execute estes procedimentos apenas no laboratório da sala.
+> [Abrir a sala no TryHackMe](https://tryhackme.com/room/25daysofchristmas). Os IPs mudam a cada implantação: substitua `<IP>` pelo endereço da Lab Machine do dia. Execute estes procedimentos apenas no laboratório da sala.
 
 ## Preparação
 

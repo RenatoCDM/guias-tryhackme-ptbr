@@ -1,6 +1,6 @@
 # Guia de resolução: Advent of Cyber 2024 Side Quest
 
-Este guia acompanha os cinco desafios da [Side Quest de 2024](https://tryhackme.com/room/adventofcyber24sidequest). As respostas ficam mascaradas. Obtenha os valores nos laboratórios da sua sessão e use a senha de cada cartão encontrado na sala principal do [Advent of Cyber 2024](https://tryhackme.com/room/adventofcyber2024).
+Este guia acompanha os cinco desafios da [Side Quest de 2024](https://tryhackme.com/room/adventofcyber24sidequest). Obtenha os valores nos laboratórios da sua sessão e use a senha de cada cartão encontrado na sala principal do [Advent of Cyber 2024](https://tryhackme.com/room/adventofcyber2024).
 
 Para as tarefas que exigem uma máquina de ataque, use uma máquina Linux própria conectada à VPN ou a AttackBox do TryHackMe. Recomendamos a máquina própria para conservar histórico, arquivos e ferramentas entre sessões; veja as [opções de conexão](../../../README.md#máquina-local-conectada-à-vpn). As VMs gráficas e os arquivos fornecidos pela sala podem ser usados diretamente quando a tarefa assim orientar.
 
@@ -170,7 +170,7 @@ nmap -sT -p 22,80,1337,21337 <IP_T3>
 
 ### Extraia `foothold.txt` do backup
 
-O índice `http://<IP_T3>/backup/` expõe `enc`, `recommended-passwords.txt` e `secure-storage.zip`. O ZIP exige uma senha transformada pelo executável `enc`. Baixe os três arquivos, gere os candidatos com a lista fornecida e teste cada um até encontrar o que abre o arquivo. O script original [testar_senhas_zip.py](scripts/testar_senhas_zip.py) automatiza essa etapa sem embutir a resposta.
+O índice `http://<IP_T3>/backup/` expõe `enc`, `recommended-passwords.txt` e `secure-storage.zip`. O ZIP exige uma senha transformada pelo executável `enc`. Baixe os três arquivos, gere os candidatos com a lista fornecida e teste cada um até encontrar o que abre o arquivo. O script original [testar_senhas_zip.py](scripts/testar_senhas_zip.py) automatiza essa etapa.
 
 ```bash
 mkdir -p t3 && cd t3

@@ -1,6 +1,6 @@
 # Guia de resolução: 25 Days of Cyber Security
 
-> **Este guia mostra como obter as respostas, sem revelá-las.** [Abrir a sala no TryHackMe](https://tryhackme.com/room/learncyberin25days). O endereço da máquina muda a cada implantação: substitua `<IP>` pelo IP mostrado na tarefa do dia. Execute os comandos apenas nos laboratórios autorizados.
+> [Abrir a sala no TryHackMe](https://tryhackme.com/room/learncyberin25days). O endereço da máquina muda a cada implantação: substitua `<IP>` pelo IP mostrado na tarefa do dia. Execute os comandos apenas nos laboratórios autorizados.
 
 Esta sala reúne desafios conhecidos da série Advent of Cyber, mas aparece no TryHackMe com o nome **25 Days of Cyber Security**. Por isso, ela figura como extra na série deste repositório. Não há uma data de criação confirmada para esta versão da sala.
 

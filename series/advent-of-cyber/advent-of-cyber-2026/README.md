@@ -1,6 +1,6 @@
 # Advent of Cyber 2026 - guias por dia
 
-Este índice reúne os guias em português do Brasil para as salas do [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26). Cada guia apresenta os procedimentos necessários para resolver a sala e máscaras das respostas, sem revelar as respostas completas. As salas cujas instruções forem autossuficientes terão um link direto para o TryHackMe e essa indicação na tabela.
+Este índice reúne os guias em português do Brasil para as salas do [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26). Cada guia apresenta os procedimentos necessários para resolver a sala. As salas cujas instruções forem autossuficientes terão um link direto para o TryHackMe e essa indicação na tabela.
 
 | Dia | Sala | Assuntos principais |
 | --- | --- | --- |

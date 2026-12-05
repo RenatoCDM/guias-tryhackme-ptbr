@@ -1,6 +1,6 @@
 # Guia de resolução: Advent of Cyber 2023
 
-Este guia acompanha os desafios práticos da [sala Advent of Cyber 2023](https://tryhackme.com/room/adventofcyber2023). Ele descreve os procedimentos para encontrar as respostas no laboratório, sem publicar flags ou respostas completas. Execute os testes apenas nas máquinas disponibilizadas pela sala.
+Este guia acompanha os desafios práticos da [sala Advent of Cyber 2023](https://tryhackme.com/room/adventofcyber2023). Ele descreve os procedimentos para encontrar as respostas no laboratório. Execute os testes apenas nas máquinas disponibilizadas pela sala.
 
 ## Preparação
 

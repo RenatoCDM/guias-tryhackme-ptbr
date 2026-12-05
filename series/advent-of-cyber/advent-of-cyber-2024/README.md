@@ -1,6 +1,6 @@
 # Guia de resolução: Advent of Cyber 2024
 
-Este guia acompanha a [sala Advent of Cyber 2024](https://tryhackme.com/room/adventofcyber2024). Ele mostra como investigar cada laboratório e chegar às respostas, sem publicar flags ou valores completos. Use apenas as máquinas autorizadas da sala e uma conexão à rede do TryHackMe.
+Este guia acompanha a [sala Advent of Cyber 2024](https://tryhackme.com/room/adventofcyber2024). Ele mostra como investigar cada laboratório e chegar às respostas. Use apenas as máquinas autorizadas da sala e uma conexão à rede do TryHackMe.
 
 ## Preparação
 

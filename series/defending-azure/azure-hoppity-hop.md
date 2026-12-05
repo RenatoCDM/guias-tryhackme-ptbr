@@ -1,6 +1,6 @@
 # Azure: Hoppity Hop
 
-Este guia resolve a sala [Azure: Hoppity Hop](https://tryhackme.com/room/azhoppityhop) do path Defending Azure. A exploração usa a identidade gerenciada de uma VM inicial para consultar os recursos Azure e executar um comando de leitura na segunda VM. A flag completa não é publicada.
+Este guia resolve a sala [Azure: Hoppity Hop](https://tryhackme.com/room/azhoppityhop) do path Defending Azure. A exploração usa a identidade gerenciada de uma VM inicial para consultar os recursos Azure e executar um comando de leitura na segunda VM.
 
 Você pode usar uma máquina Linux própria ou a AttackBox para o SSH. A máquina própria é recomendada para manter os comandos e arquivos após o encerramento da sessão; a AttackBox também funciona. Use os endereços e as credenciais temporárias exibidos na sua instância da sala.
 

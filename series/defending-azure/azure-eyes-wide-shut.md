@@ -1,6 +1,6 @@
 # Azure: Eyes Wide Shut
 
-Este guia resolve a sala [Azure: Eyes Wide Shut](https://tryhackme.com/room/eyeswideshut) do path Defending Azure. O objetivo é descobrir como uma VM exposta permite usar sua identidade gerenciada para acessar um segredo no Azure Key Vault. A flag completa não é publicada aqui.
+Este guia resolve a sala [Azure: Eyes Wide Shut](https://tryhackme.com/room/eyeswideshut) do path Defending Azure. O objetivo é descobrir como uma VM exposta permite usar sua identidade gerenciada para acessar um segredo no Azure Key Vault.
 
 Você pode usar uma máquina Linux própria ou a AttackBox para o acesso SSH. A máquina própria é recomendada quando você quer conservar o histórico e os arquivos depois da sessão; a AttackBox também funciona. O acesso ao portal Azure e à VM pública deste exercício não depende da VPN do TryHackMe.
 

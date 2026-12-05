@@ -1,6 +1,6 @@
 # Guia de resolução: Advent of Cyber 4 (2022)
 
-> Este guia mostra como chegar às respostas sem publicar as flags. [Abra a sala no TryHackMe](https://tryhackme.com/room/adventofcyber4). Execute os testes apenas nas máquinas da sala. Os IPs mudam a cada inicialização.
+> [Abra a sala no TryHackMe](https://tryhackme.com/room/adventofcyber4). Execute os testes apenas nas máquinas da sala. Os IPs mudam a cada inicialização.
 
 ## Preparação
 

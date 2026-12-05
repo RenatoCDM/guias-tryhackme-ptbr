@@ -1,6 +1,6 @@
 # Side Quest 1 - The Unwinnable Game
 
-Este guia acompanha a sala [SQ1: The Unwinnable Game](https://tryhackme.com/room/sq1-the-unwinnable-game-se4d), do Advent of Cyber 2026. O objetivo é abrir o cofre do portal, obter acesso ao serviço de recuperação e avançar até a conta que controla o relay. Há cinco provas. As respostas completas não são publicadas aqui.
+Este guia acompanha a sala [SQ1: The Unwinnable Game](https://tryhackme.com/room/sq1-the-unwinnable-game-se4d), do Advent of Cyber 2026. O objetivo é abrir o cofre do portal, obter acesso ao serviço de recuperação e avançar até a conta que controla o relay. Há cinco provas.
 
 Use uma máquina Linux própria conectada à VPN do TryHackMe ou a AttackBox. A primeira opção é recomendada quando você quer conservar o histórico e os arquivos entre sessões; a AttackBox também funciona. Substitua o IP dos exemplos pelo endereço da **Lab Machine** da sua sala. Todos os comandos abaixo são destinados somente a esse alvo laboratorial.
 

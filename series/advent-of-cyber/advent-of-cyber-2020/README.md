@@ -1,6 +1,6 @@
 # Guia de resolução: Advent of Cyber 2 (2020)
 
-> **Este guia mostra como obter as respostas, sem revelá-las.** [Abrir a sala no TryHackMe](https://tryhackme.com/room/adventofcyber2). O endereço da máquina muda a cada implantação: substitua `<IP>` pelo IP mostrado na tarefa do dia. Execute os comandos apenas nos laboratórios autorizados.
+> [Abrir a sala no TryHackMe](https://tryhackme.com/room/adventofcyber2). O endereço da máquina muda a cada implantação: substitua `<IP>` pelo IP mostrado na tarefa do dia. Execute os comandos apenas nos laboratórios autorizados.
 
 ## Preparação
 

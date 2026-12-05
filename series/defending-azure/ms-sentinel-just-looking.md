@@ -1,6 +1,6 @@
 # MS Sentinel: Just Looking
 
-Guia para a sala [MS Sentinel: Just Looking](https://tryhackme.com/room/justlooking), do path Defending Azure. O exercício usa uma assinatura Azure temporária, um workspace do Microsoft Sentinel e registros históricos de autenticação e auditoria. As respostas completas não são publicadas aqui.
+Guia para a sala [MS Sentinel: Just Looking](https://tryhackme.com/room/justlooking), do path Defending Azure. O exercício usa uma assinatura Azure temporária, um workspace do Microsoft Sentinel e registros históricos de autenticação e auditoria.
 
 ## 1. Preparar o laboratório
 

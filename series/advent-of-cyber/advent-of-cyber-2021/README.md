@@ -1,6 +1,6 @@
 # Guia de resolução: Advent of Cyber 3 (2021)
 
-> **Este guia mostra como obter as respostas, sem revelá-las.** [Abrir a sala no TryHackMe](https://tryhackme.com/room/adventofcyber3). Use somente máquinas e contas do laboratório autorizado. Os endereços mudam a cada implantação: substitua `<IP>` pelo IP da tarefa.
+> [Abrir a sala no TryHackMe](https://tryhackme.com/room/adventofcyber3). Use somente máquinas e contas do laboratório autorizado. Os endereços mudam a cada implantação: substitua `<IP>` pelo IP da tarefa.
 
 ## Preparação
 

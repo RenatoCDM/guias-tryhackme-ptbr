@@ -1,6 +1,6 @@
 # Advent of Cyber 2026 - Side Quests
 
-As Side Quests são desafios opcionais do [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26/sidequest). Cada sala explorada recebe um guia próprio, sem publicar as flags completas.
+As Side Quests são desafios opcionais do [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26/sidequest). Cada sala explorada recebe um guia próprio.
 
 | Missão | Sala | Assuntos principais |
 | --- | --- | --- |
