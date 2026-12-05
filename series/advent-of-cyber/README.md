@@ -14,7 +14,8 @@ Guias em português do Brasil para as salas anuais **Advent of Cyber** do TryHac
 | [Advent of Cyber 2024 Side Quest](advent-of-cyber-2024-sidequest/README.md) | PCAP, ROS, heap, Active Directory e aplicações Web |
 | [Advent of Cyber 2025](advent-of-cyber-2025/README.md) | Linux, phishing, SIEM, IA, segurança Web, senhas, malware, redes, contêineres, perícia, sistemas industriais e nuvem |
 | [Advent of Cyber 2025 Side Quest](advent-of-cyber-2025-sidequest/README.md) | OSINT, engenharia reversa, exploração Web, DNS, SMTP e autenticação |
-| [Advent of Cyber 2026](advent-of-cyber-2026/README.md) | Guias por dia, acrescentados conforme as salas forem resolvidas |
+| [Advent of Cyber 2026](advent-of-cyber-2026/README.md) | Contas, senhas, phishing e Linux; os dias instrutivos apontam para as próprias salas |
+| [Advent of Cyber 2026 Side Quests](advent-of-cyber-2026-sidequest/README.md) | Desafios opcionais de exploração; a primeira missão cobre placar do cliente, injeção de comandos e permissões no Linux |
 | [Extra: 25 Days of Cyber Security](25-days-of-cyber-security/README.md) | Desafios de Web, redes, Linux, Windows, perícia e exploração final reunidos em uma sala; data desta versão não confirmada |
 
 [Voltar à página principal](../../README.md)

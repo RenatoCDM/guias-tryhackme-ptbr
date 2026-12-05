@@ -1,0 +1,11 @@
+# Advent of Cyber 2026 - Side Quests
+
+As Side Quests são desafios opcionais do [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26/sidequest). Cada sala explorada recebe um guia próprio, sem publicar as flags completas.
+
+| Missão | Sala | Assuntos principais |
+| --- | --- | --- |
+| Side Quest 1 | [The Unwinnable Game](side-quest-01-the-unwinnable-game.md) | Placar assinado no cliente, injeção de comandos, derivação de senha e tarefa de manutenção executada como administrador |
+
+As demais missões serão adicionadas conforme forem liberadas e resolvidas.
+
+[Voltar à série Advent of Cyber](../README.md)

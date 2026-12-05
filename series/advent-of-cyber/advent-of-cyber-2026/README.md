@@ -5,7 +5,10 @@ Este índice reúne os guias em português do Brasil para as salas do [Advent of
 | Dia | Sala | Assuntos principais |
 | --- | --- | --- |
 | 1 | [Who's Home?](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91) | Contas locais, grupos de administradores, logs de criação e acesso, verificação de justificativas e desativação de uma conta suspeita. As instruções da própria sala são autossuficientes para encontrar as respostas. |
+| 2 | [Key Under the Mat](https://tryhackme.com/room/passwordsecurity-aoc2026-vo0cxhha12) | Segurança de senhas e exercícios interativos. As instruções da própria sala são autossuficientes para encontrar as respostas. |
+| 3 | [Gone Phishing](https://tryhackme.com/room/phishing-aoc2026-o2380uhfet) | Engenharia social, verificação do remetente e do destino de links, e classificação de e-mails no simulador. As instruções da própria sala são autossuficientes para encontrar as respostas. |
+| 4 | [/home Alone](https://tryhackme.com/room/linuxcli-aoc2026-h0bct7wopg) | Comandos básicos de Linux, inspeção de serviços e leitura de um script na VM. As instruções da própria sala são autossuficientes para encontrar a resposta. |
 
-Os próximos dias serão acrescentados após a resolução e a verificação das respectivas salas.
+Os próximos dias serão acrescentados após a resolução e a verificação das respectivas salas. As missões extras com exploração têm [uma página própria de Side Quests](../advent-of-cyber-2026-sidequest/README.md).
 
 [Voltar à série Advent of Cyber](../README.md)
