@@ -8,6 +8,7 @@ Este índice reúne os guias em português do Brasil para as salas do [Advent of
 | 2 | [Key Under the Mat](https://tryhackme.com/room/passwordsecurity-aoc2026-vo0cxhha12) | Segurança de senhas e exercícios interativos. As instruções da própria sala são autossuficientes para encontrar as respostas. |
 | 3 | [Gone Phishing](https://tryhackme.com/room/phishing-aoc2026-o2380uhfet) | Engenharia social, verificação do remetente e do destino de links, e classificação de e-mails no simulador. As instruções da própria sala são autossuficientes para encontrar as respostas. |
 | 4 | [/home Alone](https://tryhackme.com/room/linuxcli-aoc2026-h0bct7wopg) | Comandos básicos de Linux, inspeção de serviços e leitura de um script na VM. As instruções da própria sala são autossuficientes para encontrar a resposta. |
+| 5 | [Open House](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy) | OSINT em páginas públicas, leitura de `robots.txt`, descoberta de um arquivo não listado, metadados de PDF com `exiftool` e associação de um usuário à equipe. As instruções da própria sala são autossuficientes para encontrar as respostas. |
 
 Os próximos dias serão acrescentados após a resolução e a verificação das respectivas salas. As missões extras com exploração têm [uma página própria de Side Quests](../advent-of-cyber-2026-sidequest/README.md).
 
