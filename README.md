@@ -11,7 +11,7 @@ Este repositório ajuda pessoas no Brasil a resolver as tarefas das salas do Try
 
 ## Como usar
 
-Abra a página da série, escolha o ano e, na edição de 2025, selecione o dia ou a Side Quest. Substitua `<IP>` pelo endereço da máquina do seu laboratório. Os guias mostram os procedimentos e máscaras de resposta com dicas entre parênteses. Execute os procedimentos apenas em ambientes autorizados.
+Abra a página da série e escolha a sala (room) para acessar o seu guia. Substitua `<IP>` pelo endereço da máquina do seu laboratório. Os guias mostram os procedimentos e máscaras de resposta com dicas entre parênteses. Execute os procedimentos apenas em ambientes autorizados.
 
 ## Máquina local conectada à VPN
 
