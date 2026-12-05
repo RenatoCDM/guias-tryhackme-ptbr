@@ -24,14 +24,14 @@ Procure `SCORE_SECRET`, `submitScore` e a requisição `POST /api/score`. O nave
 
 ## 2. Abrir o cofre e obter a primeira prova
 
-Calcule a assinatura de uma pontuação alta e envie o mesmo formato JSON usado por `game.js`. O exemplo usa 100 pontos. Guarde o cookie de sessão porque ele autoriza o acesso posterior ao cofre:
+Calcule a assinatura de uma pontuação alta e envie o mesmo formato JSON usado por `game.js`. Substitua o marcador `COLE_AQUI_O_SCORE_SECRET_DE_game.js` pelo valor que você leu no arquivo da sua instância. O exemplo usa 100 pontos. Guarde o cookie de sessão porque ele autoriza o acesso posterior ao cofre:
 
 ```bash
 export SIG=$(python3 - <<'PY'
 import hashlib
 import hmac
 
-key = b"yeti-loves-round-numbers"
+key = b"COLE_AQUI_O_SCORE_SECRET_DE_game.js"
 score = b"100"
 print(hmac.new(key, score, hashlib.sha256).hexdigest())
 PY
@@ -98,7 +98,7 @@ Resposta: `THM{...}`
 
 ## 5. Derivar a senha da conta de manutenção
 
-Leia `keygen.py` e `relay-maintenance-runner.py` em `/opt/cypher-stream/`. O primeiro define uma senha de `operator` como os 16 primeiros caracteres hexadecimais de SHA-256 sobre o **hostname da VM concatenado ao salt fixo**. O segundo revela que scripts gravados por `operator` em `/home/operator/maintenance` são executados periodicamente por um processo privilegiado.
+Leia `keygen.py` e `relay-maintenance-runner.py` em `/opt/cypher-stream/`. O primeiro define uma senha de `operator` como os 16 primeiros caracteres hexadecimais de SHA-256 sobre o **hostname da VM concatenado ao salt fixo**. Substitua `COLE_AQUI_O_SALT_DE_keygen.py` pelo valor lido na sua instância. O segundo revela que scripts gravados por `operator` em `/home/operator/maintenance` são executados periodicamente por um processo privilegiado.
 
 ```bash
 python3 scripts/recuperar.py "$IP" \
@@ -112,7 +112,7 @@ import hashlib
 import os
 
 hostname = os.environ["HOSTNAME_ALVO"]
-salt = "ransommit-cypher-2026"
+salt = "COLE_AQUI_O_SALT_DE_keygen.py"
 print(hashlib.sha256((hostname + salt).encode()).hexdigest()[:16])
 PY
 )
