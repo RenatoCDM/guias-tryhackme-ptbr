@@ -1,6 +1,6 @@
 # Azure Security Challenges (Defending Azure)
 
-Este é o índice das salas do módulo [Azure Security Challenges](https://tryhackme.com/path/outline/azuresecurity) do TryHackMe. Os guias mostram os procedimentos para resolver os desafios.
+Este é o índice das salas do módulo [Azure Security Challenges](https://tryhackme.com/path/outline/azuresecurity) do TryHackMe. Os guias mostram os procedimentos para resolver os desafios desta série, que cobrem investigação de incidentes no Microsoft Sentinel, segurança de repositórios e pipelines, identidades gerenciadas, permissões no Azure, Key Vault e acesso a máquinas virtuais.
 
 | Sala | Assuntos principais |
 | --- | --- |
