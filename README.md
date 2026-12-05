@@ -8,6 +8,7 @@ Este repositório ajuda pessoas no Brasil a resolver as tarefas das salas do Try
 
 - [Série Advent of Cyber](series/advent-of-cyber/README.md) - guias dos desafios de dezembro do TryHackMe, de 2019 a 2026, incluindo as Side Quests e a sala extra 25 Days of Cyber Security.
 - [Defending Azure](series/defending-azure/README.md) - guias das salas práticas de investigação e exploração em Azure.
+- [Azure Security Challenges](series/defending-azure/azure-security-challenges/README.md) - seção dos desafios práticos do learning path Defending Azure.
 
 ## Como usar
 
