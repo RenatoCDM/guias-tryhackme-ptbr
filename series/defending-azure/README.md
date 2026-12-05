@@ -5,5 +5,6 @@ Guias das salas práticas do [learning path Defending Azure](https://tryhackme.c
 | Sala | Assuntos principais |
 | --- | --- |
 | [Azure: Eyes Wide Shut](azure-eyes-wide-shut.md) | Reconhecimento de VM e Key Vault, acesso SSH, IMDS, identidade gerenciada, Azure RBAC e consulta de segredo com remoção da permissão temporária. |
+| [Azure: Hoppity Hop](azure-hoppity-hop.md) | Identidade gerenciada, função Virtual Machine Contributor e leitura remota de arquivo na segunda VM por Azure Run Command. |
 
 [Voltar aos guias](../../README.md)
