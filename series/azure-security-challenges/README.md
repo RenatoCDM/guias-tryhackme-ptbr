@@ -1,4 +1,4 @@
-# Azure Security Challenges (Learning Path Defending Azure)
+# Azure Security Challenges (Defending Azure)
 
 Este é o índice das salas do módulo [Azure Security Challenges](https://tryhackme.com/path/outline/azuresecurity) do TryHackMe. Os guias mostram os procedimentos para resolver os desafios, com máscaras no lugar das respostas completas.
 
