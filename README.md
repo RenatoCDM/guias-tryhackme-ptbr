@@ -11,6 +11,7 @@ Este repositório ajuda pessoas no Brasil a resolver as tarefas das salas do Try
 - [Windcorp](series/windcorp/README.md) - guias dos laboratórios da organização fictícia Windcorp.
 - [Azure Security Challenges (Defending Azure)](series/azure-security-challenges/README.md) - guias dos desafios práticos de investigação e exploração em Azure.
 - [Exploração web e sistemas](categorias/exploracao-web-e-sistemas/README.md) - guias de salas independentes sobre exploração de aplicações, sistemas e contêineres.
+- [Forense, criptografia e engenharia reversa](categorias/forense-criptografia-e-reversao/README.md) - guias de desafios com arquivos de rede, esteganografia, cifras e análise de programas.
 
 ## Como usar
 
