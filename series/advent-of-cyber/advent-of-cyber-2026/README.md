@@ -10,6 +10,7 @@ Este índice reúne os guias em português do Brasil para as salas do [Advent of
 | 4 | [/home Alone](https://tryhackme.com/room/linuxcli-aoc2026-h0bct7wopg) | Comandos básicos de Linux, inspeção de serviços e leitura de um script na VM. As instruções da própria sala são autossuficientes para encontrar a resposta. |
 | 5 | [Open House](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy) | OSINT em páginas públicas, leitura de `robots.txt`, descoberta de um arquivo não listado, metadados de PDF com `exiftool` e associação de um usuário à equipe. As instruções da própria sala são autossuficientes para encontrar as respostas. |
 | 6 | [hLLM Alone](https://tryhackme.com/room/llmfundamentals-aoc2026-2plxn2049t) | Fundamentos de modelos de linguagem, previsão do próximo token, alucinações, análise de phishing e pesquisa de segurança com os agentes interativos ELF e AIDE. As instruções da própria sala são autossuficientes para encontrar as respostas. |
+| 7 | [Home (Page) Alone](https://tryhackme.com/room/webbasics-aoc2026-hap1rzb4an) | Estrutura HTML, estilo CSS, interação com JavaScript, resolução DNS e requisições e respostas HTTP em um site de phishing simulado. As instruções e o site demonstrativo da própria sala são autossuficientes para encontrar as respostas. |
 
 Os próximos dias serão acrescentados após a resolução e a verificação das respectivas salas. As missões extras com exploração têm [uma página própria de Side Quests](../advent-of-cyber-2026-sidequest/README.md).
 
