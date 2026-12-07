@@ -8,5 +8,6 @@ Série de desafios independentes do [módulo New Year no TryHackMe](https://tryh
 | [Year of the Fox](year-of-the-fox.md) | SMB, autenticação básica, injeção de comando, SSH interno e desvio de `PATH`. |
 | [Year of the Pig](year-of-the-pig.md) | Senha baseada em conteúdo web, banco SQLite, troca de usuário e `sudoedit`. |
 | [Year of the Dog](year-of-the-dog.md) | Injeção SQL em cookie, análise de log SSH, Gitea e escalada por volume compartilhado. |
+| [Year of the Owl](year-of-the-owl.md) | Enumeração SNMP, pista de senha, WinRM, backups do Registro e pass-the-hash. |
 
 [Voltar aos guias](../../README.md)
