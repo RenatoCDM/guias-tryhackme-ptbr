@@ -6,6 +6,7 @@ As Side Quests são desafios opcionais do [Advent of Cyber 2026](https://tryhack
 | --- | --- | --- |
 | Side Quest 1 | [The Unwinnable Game](side-quest-01-the-unwinnable-game.md) | Placar assinado no cliente, injeção de comandos, derivação de senha e tarefa de manutenção executada como administrador |
 | Side Quest 2 | [Box Office](side-quest-02-box-office.md) | Perícia em MP4, reconstrução de ELF e solução de Sokoban |
+| Side Quest 3 | [Doctor's Orders](side-quest-03-doctors-orders.md) | OSINT, PACS/DICOM, injeção de comandos no Orthanc e escalonamento pela tarefa de backup |
 
 As demais missões serão adicionadas conforme forem liberadas e resolvidas.
 
