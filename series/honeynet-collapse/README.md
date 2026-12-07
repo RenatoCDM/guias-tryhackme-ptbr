@@ -9,5 +9,6 @@ Guias das salas do módulo [Honeynet Collapse](https://tryhackme.com/module/hone
 | [Lost in RAMslation](lost-in-ramslation.md) | Volatility 3, árvore e linhas de comando dos processos, shellcode injetado e conexões RDP. |
 | [CRM Snatch](crm-snatch.md) | Imagem E01, logon RDP, UserAssist, histórico PowerShell, Sysmon, Rclone e evidências de exfiltração. |
 | [Shock and Silence](shock-and-silence.md) | Imagem AD1 parcial, metadados NTFS, fluxos Zone.Identifier, origem do ransomware e arquivos criptografados. |
+| [The Last Trial](the-last-trial.md) | Imagem APFS, downloads do Safari, recibos de instalação, permissões TCC, exfiltração e LaunchAgents. |
 
 [Voltar aos guias](../../README.md)
