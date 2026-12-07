@@ -95,7 +95,7 @@ print(header['templates']['shape'])
 print('posição da capitã:', 8)
 ```
 
-Experimente primeiro a imagem `legacy_manifest.png` no formulário de autenticação. O retrato degradado não alcança o limiar 0,65, mas serve como ponto inicial para uma imagem adversarial. O script original [optimize_mask.py](scripts/optimize_mask.py) baixa os artefatos, usa a implementação local FaceNet/VGGFace2 como aproximação do codificador, ajusta apenas a região do retrato em direção ao vetor da capitã e testa a imagem gerada em `/api/auth`. Instale as dependências em um ambiente virtual:
+Experimente primeiro a imagem `legacy_manifest.png` no formulário de autenticação. O retrato degradado não alcança o limiar 0,65, mas serve como ponto inicial para uma imagem adversarial. O script original [optimize_mask.py](scripts/optimize_mask.py) baixa os artefatos, usa a implementação local FaceNet/VGGFace2 como aproximação do codificador, ajusta apenas a região do retrato em direção ao vetor da capitã e testa a imagem gerada em `/api/auth`. Baixe o script pelo link e salve-o no diretório de trabalho. Instale as dependências em um ambiente virtual:
 
 ```bash
 python3 -m venv --system-site-packages .venv
