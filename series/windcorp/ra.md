@@ -40,12 +40,10 @@ Entre no XMPP com `lilyle` e a senha redefinida. Envie uma mensagem para `buse@f
 Hey!! <img src=http://<VPN_IP>/a.png>
 ```
 
-O [script XMPP usado nesta resolução](scripts/ra_xmpp.py) faz a conexão e o envio sem instalar uma interface gráfica. Execute-o em outro terminal; ele espera `<IP>`, a senha da conta `lilyle` e `<VPN_IP>` nessa ordem. O script não contém senhas nem flags fixas.
+O [script XMPP usado nesta resolução](scripts/ra_xmpp.py) faz a conexão e o envio sem instalar uma interface gráfica ou bibliotecas externas. Execute-o em outro terminal; ele espera `<IP>`, a senha da conta `lilyle` e `<VPN_IP>` nessa ordem. O script não contém senhas nem flags fixas.
 
 ```bash
-python3 -m venv /tmp/ra-xmpp-venv
-/tmp/ra-xmpp-venv/bin/pip install slixmpp
-/tmp/ra-xmpp-venv/bin/python scripts/ra_xmpp.py \
+python3 scripts/ra_xmpp.py \
   <IP> '<SENHA_REDEFINIDA>' <VPN_IP>
 ```
 
