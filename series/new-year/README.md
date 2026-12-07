@@ -5,5 +5,6 @@ Série de desafios independentes do [módulo New Year no TryHackMe](https://tryh
 | Sala | Assuntos principais |
 | --- | --- |
 | [Year of the Rabbit](year-of-the-rabbit.md) | Enumeração web, redirecionamento oculto, FTP, Brainfuck e escalada via `sudo`. |
+| [Year of the Fox](year-of-the-fox.md) | SMB, autenticação básica, injeção de comando, SSH interno e desvio de `PATH`. |
 
 [Voltar aos guias](../../README.md)
