@@ -5,6 +5,7 @@ Guias de exploração dos laboratórios da organização fictícia Windcorp no T
 | Sala | Assuntos principais |
 | --- | --- |
 | [Ra](ra.md) | Recuperação de conta, SMB, XMPP/Spark, captura NTLMv2 e injeção em tarefa agendada. |
+| [Ra 2](ra2.md) | Atualização DNS insegura, certificado PFX, captura NTLMv2, portal PowerShell e impersonação. |
 | [Osiris](osiris.md) | Rubber Ducky por TFTP, diagnóstico remoto, serviço Windows, execução como SYSTEM, KeePass e DPAPI. |
 
 [Voltar aos guias](../../README.md)
