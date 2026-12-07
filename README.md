@@ -10,6 +10,7 @@ Este repositório ajuda pessoas no Brasil a resolver as tarefas das salas do Try
 - [2026: An AI Odyssey](series/an-ai-odyssey-2026/README.md) - guias das salas do evento de segurança de IA.
 - [Honeynet Collapse](series/honeynet-collapse/README.md) - investigação forense e resposta aos incidentes da DeceptiTech.
 - [Windcorp](series/windcorp/README.md) - guias dos laboratórios da organização fictícia Windcorp.
+- [New Year](series/new-year/README.md) - desafios independentes de exploração do módulo New Year.
 - [TryHack3M Special](series/tryhack3m-special/README.md) - desafios do módulo comemorativo de três milhões de usuários do TryHackMe.
 - [Azure Security Challenges (Defending Azure)](series/azure-security-challenges/README.md) - guias dos desafios práticos de investigação e exploração em Azure.
 - [Exploração web e sistemas](categorias/exploracao-web-e-sistemas/README.md) - guias de salas independentes sobre exploração de aplicações, sistemas e contêineres.
