@@ -7,7 +7,7 @@ Este repositório ajuda pessoas no Brasil a resolver as tarefas das salas do Try
 ## Guias
 
 - [Série Advent of Cyber](series/advent-of-cyber/README.md) - guias dos desafios de dezembro do TryHackMe, de 2019 a 2026, incluindo as Side Quests e a sala extra 25 Days of Cyber Security.
-- [An AI Odyssey 2026](series/an-ai-odyssey-2026/README.md) - guias das salas do evento de segurança de IA.
+- [2026: An AI Odyssey](series/an-ai-odyssey-2026/README.md) - guias das salas do evento de segurança de IA.
 - [Honeynet Collapse](series/honeynet-collapse/README.md) - investigação forense e resposta aos incidentes da DeceptiTech.
 - [Windcorp](series/windcorp/README.md) - guias dos laboratórios da organização fictícia Windcorp.
 - [TryHack3M Special](series/tryhack3m-special/README.md) - desafios do módulo comemorativo de três milhões de usuários do TryHackMe.
