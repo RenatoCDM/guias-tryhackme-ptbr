@@ -8,5 +8,6 @@ Guias das salas do módulo [Honeynet Collapse](https://tryhackme.com/module/hone
 | [Elevating Movement](elevating-movement.md) | Logons RDP, tarefa agendada, substituição de executável, despejo de LSASS e movimento lateral. |
 | [Lost in RAMslation](lost-in-ramslation.md) | Volatility 3, árvore e linhas de comando dos processos, shellcode injetado e conexões RDP. |
 | [CRM Snatch](crm-snatch.md) | Imagem E01, logon RDP, UserAssist, histórico PowerShell, Sysmon, Rclone e evidências de exfiltração. |
+| [Shock and Silence](shock-and-silence.md) | Imagem AD1 parcial, metadados NTFS, fluxos Zone.Identifier, origem do ransomware e arquivos criptografados. |
 
 [Voltar aos guias](../../README.md)
