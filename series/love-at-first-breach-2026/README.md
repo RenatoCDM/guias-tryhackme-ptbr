@@ -6,6 +6,7 @@ Guias em português do Brasil para os desafios do [Love at First Breach 2026](ht
 | --- | --- |
 | [Love Letter Locker](love-letter-locker.md) | Cadastro de conta, enumeração de objetos e acesso indevido a cartas por IDOR |
 | [CupidBot](cupidbot.md) | Injeção de prompt, alegação de autoridade e revelação de informações internas de um chatbot |
+| [TryHeartMe](tryheartme.md) | Alteração de claims de um JWT sem validação da assinatura para liberar produto oculto |
 
 Os demais guias serão adicionados após a resolução das respectivas salas.
 
