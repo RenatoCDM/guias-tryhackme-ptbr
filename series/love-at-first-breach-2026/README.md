@@ -5,6 +5,7 @@ Guias em português do Brasil para os desafios do [Love at First Breach 2026](ht
 | Sala | Assuntos principais |
 | --- | --- |
 | [Love Letter Locker](love-letter-locker.md) | Cadastro de conta, enumeração de objetos e acesso indevido a cartas por IDOR |
+| [CupidBot](cupidbot.md) | Injeção de prompt, alegação de autoridade e revelação de informações internas de um chatbot |
 
 Os demais guias serão adicionados após a resolução das respectivas salas.
 
