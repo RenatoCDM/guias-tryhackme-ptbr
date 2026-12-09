@@ -9,6 +9,7 @@ Guias em português do Brasil para os desafios do [Love at First Breach 2026](ht
 | [TryHeartMe](tryheartme.md) | Alteração de claims de um JWT sem validação da assinatura para liberar produto oculto |
 | [When Hearts Collide](when-hearts-collide.md) | Colisão MD5 entre duas imagens distintas e falha na lógica de pareamento por hash |
 | [Cupid's Matchmaker](cupids-matchmaker.md) | XSS armazenado no formulário de perfil e execução no navegador do revisor |
+| [Speed Chatting](speed-chatting.md) | Upload irrestrito de arquivo Python e execução como root no servidor da aplicação |
 
 Os demais guias serão adicionados após a resolução das respectivas salas.
 
