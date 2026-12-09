@@ -10,6 +10,7 @@ Guias em português do Brasil para os desafios do [Love at First Breach 2026](ht
 | [When Hearts Collide](when-hearts-collide.md) | Colisão MD5 entre duas imagens distintas e falha na lógica de pareamento por hash |
 | [Cupid's Matchmaker](cupids-matchmaker.md) | XSS armazenado no formulário de perfil e execução no navegador do revisor |
 | [Speed Chatting](speed-chatting.md) | Upload irrestrito de arquivo Python e execução como root no servidor da aplicação |
+| [Corp Website](corp-website.md) | React2Shell em Next.js, flag do usuário e execução elevada de Python via sudo |
 
 Os demais guias serão adicionados após a resolução das respectivas salas.
 
