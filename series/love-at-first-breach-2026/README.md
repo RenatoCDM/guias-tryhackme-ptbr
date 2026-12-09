@@ -1,0 +1,11 @@
+# Love at First Breach 2026
+
+Guias em português do Brasil para os desafios do [Love at First Breach 2026](https://tryhackme.com/module/lafbctf2026). A trilha inicial reúne dez salas de exploração web, lógica de aplicações e criptografia. O evento também oferece sete desafios avançados. Cada sala resolvida recebe um guia próprio com o procedimento reproduzido no laboratório.
+
+| Sala | Assuntos principais |
+| --- | --- |
+| [Love Letter Locker](love-letter-locker.md) | Cadastro de conta, enumeração de objetos e acesso indevido a cartas por IDOR |
+
+Os demais guias serão adicionados após a resolução das respectivas salas.
+
+[Voltar à página principal](../../README.md)
