@@ -13,6 +13,7 @@ Guias em português do Brasil para os desafios do [Love at First Breach 2026](ht
 | [Corp Website](corp-website.md) | React2Shell em Next.js, flag do usuário e execução elevada de Python via sudo |
 | [Signed Messages](signed-messages.md) | Vazamento da derivação determinística de chaves RSA e falsificação de assinatura do administrador |
 | [Hidden Deep Into my Heart](hidden-deep-into-my-heart.md) | Descoberta do cofre e de sua senha em robots.txt, seguida de acesso administrativo |
+| [Valenfind](valenfind.md) | Leitura de arquivos pelo layout, exposição da chave administrativa e análise do banco SQLite |
 
 Os demais guias serão adicionados após a resolução das respectivas salas.
 
