@@ -2,7 +2,7 @@
 
 Este guia acompanha a sala [SQ4: Hand-Me-Down](https://tryhackme.com/room/sq4-hand-me-down-t18). O objetivo é recuperar a chave de licença deixada em um dump de memória e obter a prova de administrador do Windows. A primeira parte exige perícia no processo do serviço. A segunda explora um handle privilegiado herdado pelo aplicativo de bandeja do usuário.
 
-Use a AttackBox do TryHackMe ou uma máquina Kali conectada à VPN da sala. A máquina própria ajuda a conservar os dumps, os executáveis auxiliares e o histórico dos comandos entre sessões. Os endereços IP e identificadores de processo dos exemplos devem ser substituídos pelos da sua instância. Os arquivos auxiliares deste guia estão na pasta [scripts](scripts): [sq4_modules.py](scripts/sq4_modules.py), [sq4_recover.py](scripts/sq4_recover.py), [sq4_fix_pe.py](scripts/sq4_fix_pe.py), [sq4_parent.c](scripts/sq4_parent.c) e [sq4_root.ps1](scripts/sq4_root.ps1).
+Use a AttackBox do TryHackMe ou uma máquina Kali conectada à VPN da sala. A máquina própria ajuda a conservar os dumps, os executáveis auxiliares e o histórico dos comandos entre sessões. Os endereços IP e identificadores de processo dos exemplos devem ser substituídos pelos da sua instância. Os cinco arquivos auxiliares necessários estão na pasta [scripts](scripts): [sq4_modules.py](scripts/sq4_modules.py), [sq4_recover.py](scripts/sq4_recover.py), [sq4_fix_pe.py](scripts/sq4_fix_pe.py), [sq4_parent.c](scripts/sq4_parent.c) e [sq4_root.ps1](scripts/sq4_root.ps1). Os dumps e as DLLs recuperadas são gerados a partir da sua Lab Machine pelos comandos abaixo; o executável Windows é compilado do código-fonte incluído.
 
 ## 1. Acessar a máquina e localizar o dump
 
@@ -15,7 +15,13 @@ export TARGET='IP_DA_LAB_MACHINE'
 nmap -Pn -sV -p 3389 "$TARGET"
 ```
 
-Coloque os cinco arquivos auxiliares citados acima nessa pasta. Conecte-se por RDP com a conta `testuser` e a senha fornecida pela sala. A opção `/drive` compartilha a pasta de trabalho com a VM Windows como `\\tsclient\sq4`:
+Copie os cinco arquivos da pasta `scripts` deste guia para o diretório de trabalho. Se você clonou o repositório no Kali, execute:
+
+```bash
+cp /CAMINHO/DO/REPOSITORIO/series/advent-of-cyber/advent-of-cyber-2026-sidequest/scripts/sq4_* .
+```
+
+Conecte-se por RDP com a conta `testuser` e a senha fornecida pela sala. A opção `/drive` compartilha a pasta de trabalho com a VM Windows como `\\tsclient\sq4`:
 
 ```bash
 xfreerdp3 /v:"$TARGET" /u:testuser /cert:tofu \
