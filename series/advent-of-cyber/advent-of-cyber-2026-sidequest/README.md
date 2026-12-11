@@ -8,6 +8,7 @@ As Side Quests são desafios opcionais do [Advent of Cyber 2026](https://tryhack
 | Side Quest 2 | [Box Office](side-quest-02-box-office.md) | Perícia em MP4, reconstrução de ELF e solução de Sokoban |
 | Side Quest 3 | [Doctor's Orders](side-quest-03-doctors-orders.md) | OSINT, PACS/DICOM, injeção de comandos no Orthanc e escalonamento pela tarefa de backup |
 | Side Quest 4 | [Hand-Me-Down](side-quest-04-hand-me-down.md) | Análise de dump do Windows, engenharia reversa de DLL, herança de handles e escalonamento de privilégios |
+| Side Quest 5 | [Silent Night](side-quest-05-silent-night.md) | Perícia de memória e PCAP, carregamento de DLL, fatoração RSA, decifração TLS e RC4 |
 
 As demais missões serão adicionadas conforme forem liberadas e resolvidas.
 
