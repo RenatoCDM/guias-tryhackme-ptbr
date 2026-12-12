@@ -11,4 +11,5 @@ Série de guias para as salas do [Hacker Holidays 2026](https://tryhackme.com/ha
 | 4 | [Packed Light](day-04-packed-light.md) | Análise de PCAP, código Python capturado, cookie HTTP, XOR e Base64 |
 | 5 | [Beach Bar](day-05-beach-bar.md) | Login de demonstração, desserialização YAML, execução como usuário e reutilização de senha para root |
 | 6 | [Overheard at Breakfast](day-06-overheard-at-breakfast.md) | OSINT com e-mail, hash MD5, perfil Gravatar e Base64 |
+| 7 | [Do Not Disturb](day-07-do-not-disturb.md) | Injeção NoSQL, SSTI em EJS, Node Inspector e leitura de disco pelo grupo `disk` |
 
