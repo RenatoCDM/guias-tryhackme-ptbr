@@ -16,4 +16,5 @@ Série de guias para as salas do [Hacker Holidays 2026](https://tryhackme.com/ha
 | 9 | [CryptoCabana](day-09-cryptocabana.md) | SAS exposto, enumeração de Azure Blob Storage, identidade de serviço e versões de segredos no Key Vault |
 | 10 | [The Hollow Shell](day-10-the-hollow-shell.md) | Credenciais em HTML, leitura de código, Zip Slip e execução por worker de hooks |
 | 11 | [Infinity Pool](day-11-infinity-pool.md) | Injeção em teste de rede, serviços internos, FreePBX UCP e injeção na automação root |
+| 12 | [After Hours](day-12-after-hours.md) | Repositório WMI, payload em `ConfigData`, DEFLATE bruto e análise estática de .NET |
 
