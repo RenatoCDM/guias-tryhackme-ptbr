@@ -9,4 +9,6 @@ Série de guias para as salas do [Hacker Holidays 2026](https://tryhackme.com/ha
 | 2 | [Room 404](day-02-room-404.md) | Exposição de `.git`, reconstrução do repositório e vazamento em arquivo de implantação |
 | 3 | [Complimentary](day-03-complimentary.md) | Credenciais temporárias do Cognito, função IAM de visitante e leitura excessiva no DynamoDB |
 | 4 | [Packed Light](day-04-packed-light.md) | Análise de PCAP, código Python capturado, cookie HTTP, XOR e Base64 |
+| 5 | [Beach Bar](day-05-beach-bar.md) | Login de demonstração, desserialização YAML, execução como usuário e reutilização de senha para root |
+| 6 | [Overheard at Breakfast](day-06-overheard-at-breakfast.md) | OSINT com e-mail, hash MD5, perfil Gravatar e Base64 |
 
