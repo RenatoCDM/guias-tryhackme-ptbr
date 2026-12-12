@@ -18,4 +18,5 @@ Série de guias para as salas do [Hacker Holidays 2026](https://tryhackme.com/ha
 | 11 | [Infinity Pool](day-11-infinity-pool.md) | Injeção em teste de rede, serviços internos, FreePBX UCP e injeção na automação root |
 | 12 | [After Hours](day-12-after-hours.md) | Repositório WMI, payload em `ConfigData`, DEFLATE bruto e análise estática de .NET |
 | 13 | [The Guestbook](day-13-the-guestbook.md) | Injeção de prompt entre entradas, autorização indevida de `override` e codificação Base64 |
+| 14 | [Management Wants a Word](day-14-management-wants-a-word.md) | Hives do Windows, DPAPI, senha salva no Chrome, VeraCrypt e PDF em imagem |
 
