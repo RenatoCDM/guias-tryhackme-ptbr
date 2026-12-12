@@ -12,7 +12,7 @@ from pathlib import Path
 import sys
 
 base = Path.cwd()
-exe = Path(sys.argv[1]) if len(sys.argv) > 1 else base / "video-recuperado.elf"
+exe = (Path(sys.argv[1]) if len(sys.argv) > 1 else base / "video-recuperado.elf").resolve()
 moves = (Path(sys.argv[2]) if len(sys.argv) > 2 else base / "movimentos.txt").read_text().strip()
 master, slave = pty.openpty()
 fcntl.ioctl(slave, termios.TIOCSWINSZ, struct.pack("HHHH", 32, 80, 0, 0))
