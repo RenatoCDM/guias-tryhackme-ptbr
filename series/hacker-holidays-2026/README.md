@@ -6,4 +6,7 @@ Série de guias para as salas do [Hacker Holidays 2026](https://tryhackme.com/ha
 | --- | --- | --- |
 | 0 | [The Brochure](day-00-the-brochure.md) | OSINT em rede social, leitura de pistas visuais e decodificação Base64 |
 | 1 | [The Concierge Knows Too Much](day-01-the-concierge-knows-too-much.md) | Engenharia social contra VERA, confiança baseada em nome e divulgação de instruções internas |
+| 2 | [Room 404](day-02-room-404.md) | Exposição de `.git`, reconstrução do repositório e vazamento em arquivo de implantação |
+| 3 | [Complimentary](day-03-complimentary.md) | Credenciais temporárias do Cognito, função IAM de visitante e leitura excessiva no DynamoDB |
+| 4 | [Packed Light](day-04-packed-light.md) | Análise de PCAP, código Python capturado, cookie HTTP, XOR e Base64 |
 
