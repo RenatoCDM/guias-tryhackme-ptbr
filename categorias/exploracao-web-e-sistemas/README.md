@@ -5,5 +5,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | Sala | Assuntos principais |
 | --- | --- |
 | [You're in a cave](youre-in-a-cave.md) | XXE, desserialização Java, SSH, GPG, escalada de privilégios e escape de contêiner. |
+| [Dotwut's ModelForge](dotwuts-modelforge.md) | PickleScan, desserialização Python, escape de contêiner por hooks e escalada via sudo/rsync. |
 
 [Voltar aos guias](../../README.md)
