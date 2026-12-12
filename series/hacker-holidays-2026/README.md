@@ -14,4 +14,5 @@ Série de guias para as salas do [Hacker Holidays 2026](https://tryhackme.com/ha
 | 7 | [Do Not Disturb](day-07-do-not-disturb.md) | Injeção NoSQL, SSTI em EJS, Node Inspector e leitura de disco pelo grupo `disk` |
 | 8 | [Towel on the Sunbed](day-08-towel-on-the-sunbed.md) | Condição de corrida em `POST /claim`, concorrência HTTP e acesso ao Whale Vault |
 | 9 | [CryptoCabana](day-09-cryptocabana.md) | SAS exposto, enumeração de Azure Blob Storage, identidade de serviço e versões de segredos no Key Vault |
+| 10 | [The Hollow Shell](day-10-the-hollow-shell.md) | Credenciais em HTML, leitura de código, Zip Slip e execução por worker de hooks |
 
