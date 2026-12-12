@@ -33,7 +33,7 @@ Na árvore KAPE do servidor de backup, examine o script PowerShell em `C/Windows
 Uma busca local ajuda a encontrar o script e o artefato de staging:
 
 ```bash
-find Artifacts -type f \( -name 'Setup-BackupServer.ps1' -o -name 'sysbackup_*.dat' \)
+find . -type f \( -name 'Setup-BackupServer.ps1' -o -name 'sysbackup_*.dat' \)
 ```
 
 Valide cada resposta no TryHackMe. Encerre a Lab Machine e remova a cópia local dos artefatos ao terminar.

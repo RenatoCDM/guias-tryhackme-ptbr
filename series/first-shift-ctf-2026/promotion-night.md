@@ -26,7 +26,21 @@ index=scenario EventCode=3 SourceHostname="SRV-JMP.deceptitech.thm"
 
 Pesquise comandos de enumeração de compartilhamentos dirigidos ao servidor de arquivos. Abra os eventos próximos e siga `ParentImage`, `ParentProcessId` e `ProcessId` até a DLL que iniciou o reconhecimento. Busque também `schtasks` para identificar a tarefa criada para persistência.
 
-Nos eventos PowerShell 4104, agrupe os fragmentos pelo `ScriptBlockId` e ordene por `MessageNumber`. Reconstrua o bloco antes de decodificar o shellcode embutido. Calcule o MD5 **dos bytes decodificados**, não da representação Base64. Compare a comunicação externa e os indicadores do carregador com relatórios de inteligência para reconhecer o framework C2.
+Nos eventos PowerShell 4104, agrupe os fragmentos pelo `ScriptBlockId` e ordene por `MessageNumber`. Reconstrua o bloco antes de decodificar o shellcode embutido. Uma busca que ajuda a localizar os blocos maiores é:
+
+```spl
+index=scenario EventCode=4104
+| rex field=_raw "Creating Scriptblock text \((?<parte>\d+) of (?<total>\d+)\):"
+| rex field=_raw "(?s)\):\s*(?<trecho>.*?)\s*ScriptBlock ID:"
+| sort 0 ScriptBlockId parte
+| stats list(trecho) as trechos by ScriptBlockId
+| eval bloco=mvjoin(trechos, "")
+| eval tamanho=len(bloco)
+| table ScriptBlockId tamanho bloco
+| sort -tamanho
+```
+
+Confira o nome real do campo de ID na sua fonte. No carregador, extraia a string Base64 e aplique **From Base64**, depois **XOR com a chave decimal 35** no CyberChef. Calcule o MD5 **dos bytes resultantes**, não da representação Base64. Compare a comunicação externa e os indicadores do carregador com relatórios de inteligência para reconhecer o framework C2.
 
 ## 3. Movimento lateral e AWS
 
