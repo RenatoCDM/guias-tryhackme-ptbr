@@ -12,4 +12,5 @@ Série de guias para as salas do [Hacker Holidays 2026](https://tryhackme.com/ha
 | 5 | [Beach Bar](day-05-beach-bar.md) | Login de demonstração, desserialização YAML, execução como usuário e reutilização de senha para root |
 | 6 | [Overheard at Breakfast](day-06-overheard-at-breakfast.md) | OSINT com e-mail, hash MD5, perfil Gravatar e Base64 |
 | 7 | [Do Not Disturb](day-07-do-not-disturb.md) | Injeção NoSQL, SSTI em EJS, Node Inspector e leitura de disco pelo grupo `disk` |
+| 8 | [Towel on the Sunbed](day-08-towel-on-the-sunbed.md) | Condição de corrida em `POST /claim`, concorrência HTTP e acesso ao Whale Vault |
 
