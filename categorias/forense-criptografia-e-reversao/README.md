@@ -9,5 +9,6 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 | [The Interview](the-interview.md) | Imagem E01, análise de projeto .NET, histórico do Defender, hash SHA-256 e engenharia reversa de payload. |
 | [The Hollow Process](the-hollow-process.md) | Coleta Kansa, correlação de processos, rede, tarefas, WMI, registro e recuperação de serviço. |
 | [Microsoft ADCS Abuse Detection Challenge](microsoft-adcs-abuse-detection-challenge.md) | EVTX, Sysmon, Kerberoasting, templates AD CS, emissão, PKINIT e certificados forjados. |
+| [Squid Game](squid-game.md) | Análise estática de documentos OLE, macros VBA, PowerShell codificado, Gzip, XOR e shellcode Cobalt Strike. |
 
 [Voltar aos guias](../../README.md)
