@@ -10,5 +10,7 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 | [The Hollow Process](the-hollow-process.md) | Coleta Kansa, correlação de processos, rede, tarefas, WMI, registro e recuperação de serviço. |
 | [Microsoft ADCS Abuse Detection Challenge](microsoft-adcs-abuse-detection-challenge.md) | EVTX, Sysmon, Kerberoasting, templates AD CS, emissão, PKINIT e certificados forjados. |
 | [Squid Game](squid-game.md) | Análise estática de documentos OLE, macros VBA, PowerShell codificado, Gzip, XOR e shellcode Cobalt Strike. |
+| [Investigating Windows 2.0](investigating-windows-2.md) | Persistência no registro, tarefas e WMI, Procmon, Loki e criação de regra YARA. |
+| [Investigating Windows 3.x](investigating-windows-3.md) | Autoruns, Sysmon, payload PowerShell, Procmon, cadeia de impressão e injeção de processo. |
 
 [Voltar aos guias](../../README.md)
