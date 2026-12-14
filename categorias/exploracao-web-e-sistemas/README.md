@@ -1,10 +1,9 @@
 # Exploração web e sistemas
 
-Guias de salas independentes sobre exploração de aplicações, serviços, sistemas e contêineres. Cada guia reúne as etapas de reconhecimento, exploração e obtenção das provas no próprio laboratório. Salas walkthrough autossuficientes aparecem com link direto.
+Guias de salas independentes sobre exploração de aplicações, serviços, sistemas e contêineres. Cada guia reúne as etapas de reconhecimento, exploração e obtenção das provas no próprio laboratório.
 
 | Sala | Assuntos principais |
 | --- | --- |
-| [Attacktive Directory](https://tryhackme.com/room/attacktivedirectory) | Enumeração SMB e Kerberos, AS-REP roasting, DCSync e pass-the-hash. |
 | [Borderlands](borderlands.md) | Git exposto, APK e Vigenère, SQLi, pivô por vsftpd e sequestro de rotas BGP. |
 | [NahamStore](nahamstore.md) | XSS, redirecionamento, CSRF, IDOR, LFI, SSRF, XXE, RCE e SQLi. |
 | [You're in a cave](youre-in-a-cave.md) | XXE, desserialização Java, SSH, GPG, escalada de privilégios e escape de contêiner. |
