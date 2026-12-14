@@ -4,6 +4,7 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 
 | Sala | Assuntos principais |
 | --- | --- |
+| [CTF collection Vol.1](ctf-collection-vol-1.md) | Base64 e Base58, EXIF, esteganografia, cifras, QR, OSINT, reparo de PNG e análise de PCAP. |
 | [Searchlight – IMINT](searchlight-imint.md) | Investigação de imagens e vídeo, busca reversa, mapas e validação de fontes. |
 | [Masterminds](masterminds.md) | Análise de PCAPs em Brim, DNS, HTTP, Suricata e inteligência de ameaças. |
 | [CCT2019](cct2019.md) | Captura USB e TCP, cryptcat, engenharia reversa .NET, esteganografia, Enigma e cifras clássicas. |
