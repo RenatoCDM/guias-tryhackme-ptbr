@@ -247,13 +247,15 @@ cat flag.txt
 exiftool approved.xlsx
 ```
 
-Para testar cada senha sem expô-la no histórico do terminal, use `imaplib.IMAP4('<IP_T4>', 143)` em um script Python, chame `login('developer@test.corp', senha)` e, após o primeiro sucesso, use `select('INBOX')`, `search(None, 'ALL')` e `fetch(id, '(RFC822)')`. As mensagens do remetente `snowflakes.crawler@socmas.corp` indicam o documento que a conta automatizada espera receber. O email também informa que somente conexões HTTPS de saída pela porta 443 são permitidas.
+Para testar cada senha sem expô-la no histórico do terminal, use `imaplib.IMAP4('<IP_T4>', 143)` em um script Python, chame `login('developer@test.corp', senha)` e, após o primeiro sucesso, use `select('INBOX')`, `search(None, 'ALL')` e `fetch(id, '(RFC822)')`. As mensagens do remetente `snowflakes.crawler@socmas.corp` indicam o documento que a conta automatizada espera receber. A política de saída restringe a conexão à porta 443; valide o protocolo aceito no seu receptor.
 
 **Resposta:** `THM{unl...}` (conteúdo de `flag.txt` no SMB).
 
 ### Obtenha a sessão da conta automatizada
 
-Prepare um documento com macro que, ao abrir, faça uma conexão HTTPS de retorno à sua máquina da VPN. Configure um receptor em `443/tcp` e envie o documento pela conta `developer@test.corp` ao remetente da solicitação. Inspecione a resposta do correio e o tráfego no receptor: o processamento da mensagem é periódico. Arquivos com extensão `docm` são adequados para uma macro; um arquivo `docx` comum não armazena VBA executável. A execução ocorre como `scrawler`.
+Prepare um documento com macro `AutoOpen` e `Document_Open` e envie o anexo `docm` por SMTP autenticado (`developer@test.corp`, porta 587) a `snowflakes.crawler@socmas.corp`. O processamento é periódico e pode demorar alguns minutos. Uma resposta reclamando do anexo não significa que a macro falhou: confirme a execução pelo tráfego no receptor. Nesta instância, a macro executou como `scrawler`.
+
+Para uma primeira prova de execução, a macro pode ler `C:\Users\scrawler\Desktop\user.txt` com `Open ... For Input`, `Input$(LOF(...))` e enviar o conteúdo em uma requisição ao seu receptor na porta 443. A mesma técnica permite consultar o valor `DefaultPassword` em `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon`. Trate esses dados como segredos e não os inclua no guia publicado. O arquivo `user.txt` já é acessível como `scrawler`; não exige o pivô para IIS.
 
 Na sessão obtida, enumere as credenciais de `scrawler` no registro `Winlogon`, os usuários do domínio e as descrições das contas. Uma descrição divulga a senha de `Winterberry_Locksmit`; teste sua reutilização para `Krampus_Debugger`. Essa conta possui `GenericWrite` sobre `Krampus_Shadow`.
 
@@ -262,13 +264,13 @@ reg query "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon"
 whoami /all
 ```
 
-Use `pyWhisker` ou `certipy-ad shadow auto` para adicionar temporariamente uma credencial de chave à conta `Krampus_Shadow` e solicitar sua autenticação Kerberos. A conta pertence ao grupo que administra o IIS e permite uma sessão WinRM. No servidor web, altere uma página Razor do aplicativo para executar um comando como a identidade do pool do IIS. Essa sessão permite ler o arquivo `user.txt`.
+Para alcançar os serviços internos de AD, inicie um servidor Chisel com `--reverse` na sua Kali e, pela macro, execute um cliente Chisel na VM com os encaminhamentos `R:389:127.0.0.1:389` e `R:88:127.0.0.1:88`. Valide as portas locais antes de consultar LDAP e Kerberos. A conta `Krampus_Debugger` possui `GenericWrite` sobre `Krampus_Shadow`; use `pyWhisker` ou `certipy-ad shadow auto` para adicionar temporariamente uma credencial de chave e recuperar uma credencial de autenticação da segunda conta. Remova a chave após o teste. Nesta VM, o certificado do controlador estava vencido e o PKINIT retornou `KDC_ERR_PADATA_TYPE_NOSUPP`, portanto é preciso verificar o estado do certificado antes de depender desse caminho.
 
-**Resposta:** `THM{kra...}` (conteúdo de `user.txt`).
+**Resposta:** `THM{kra...}` (conteúdo de `C:\Users\scrawler\Desktop\user.txt`).
 
 ### Eleve privilégios na máquina Windows
 
-Na sessão do pool do IIS, execute `whoami /priv` e confirme `SeImpersonatePrivilege`. Use uma técnica de personificação compatível com essa versão do Windows, como EfsPotato, para obter uma sessão `NT AUTHORITY\SYSTEM`. Procure `root.txt` e leia seu conteúdo. Remova as credenciais de chave adicionadas à conta e os arquivos de apoio ao terminar.
+Depois de obter uma credencial de `Krampus_Shadow`, encaminhe também a porta interna `5985` pelo Chisel e use WinRM. A conta integra `KrampusIIS` e pode gravar em `C:\inetpub\wwwroot`: coloque ali uma página ASPX ou Razor mínima que execute um comando controlado e confirme que a identidade resultante é a do pool do IIS. Nessa sessão, execute `whoami /priv` e confirme `SeImpersonatePrivilege`. Use uma técnica de personificação compatível com essa versão do Windows, como EfsPotato, para obter uma sessão `NT AUTHORITY\SYSTEM`. Leia `C:\Users\Krampus_Proxy\Desktop\root.txt`. Remova as credenciais de chave adicionadas à conta e os arquivos de apoio ao terminar.
 
 ```powershell
 whoami /priv
