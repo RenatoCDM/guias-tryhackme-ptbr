@@ -4,6 +4,7 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 
 | Sala | Assuntos principais |
 | --- | --- |
+| [Crack The Hash Level 2](crack-the-hash-level-2.md) | Identificação de hashes, wordlists temáticas, regras de mutação, John e Hashcat. |
 | [Carnage](carnage.md) | Análise de PCAP, HTTP, TLS, DNS, SMTP e identificação de infraestrutura Cobalt Strike. |
 | [CTF collection Vol.1](ctf-collection-vol-1.md) | Base64 e Base58, EXIF, esteganografia, cifras, QR, OSINT, reparo de PNG e análise de PCAP. |
 | [Searchlight – IMINT](searchlight-imint.md) | Investigação de imagens e vídeo, busca reversa, mapas e validação de fontes. |
