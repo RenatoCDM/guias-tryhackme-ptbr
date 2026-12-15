@@ -8,6 +8,7 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 | [Carnage](carnage.md) | Análise de PCAP, HTTP, TLS, DNS, SMTP e identificação de infraestrutura Cobalt Strike. |
 | [Disk Analysis & Autopsy](disk-analysis-autopsy.md) | Imagem E01, Autopsy, artefatos Windows, registro, histórico PowerShell e YARA. |
 | [REvil Corp](revil-corp.md) | Redline, histórico de downloads, ransomware, timeline e indicadores de comprometimento. |
+| [Volt Typhoon](volt-typhoon.md) | Splunk, ADSelfService Plus, WMIC, PowerShell, persistência, coleta e C2. |
 | [CTF collection Vol.1](ctf-collection-vol-1.md) | Base64 e Base58, EXIF, esteganografia, cifras, QR, OSINT, reparo de PNG e análise de PCAP. |
 | [Searchlight – IMINT](searchlight-imint.md) | Investigação de imagens e vídeo, busca reversa, mapas e validação de fontes. |
 | [Masterminds](masterminds.md) | Análise de PCAPs em Brim, DNS, HTTP, Suricata e inteligência de ameaças. |
