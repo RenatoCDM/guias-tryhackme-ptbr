@@ -255,7 +255,7 @@ Para testar cada senha sem expô-la no histórico do terminal, use `imaplib.IMAP
 
 Prepare um documento com macro `AutoOpen` e `Document_Open` e envie o anexo `docm` por SMTP autenticado (`developer@test.corp`, porta 587) a `snowflakes.crawler@socmas.corp`. O processamento é periódico e pode demorar alguns minutos. Uma resposta reclamando do anexo não significa que a macro falhou: confirme a execução pelo tráfego no receptor. Nesta instância, a macro executou como `scrawler`.
 
-Para uma primeira prova de execução, a macro pode ler `C:\Users\scrawler\Desktop\user.txt` com `Open ... For Input`, `Input$(LOF(...))` e enviar o conteúdo em uma requisição ao seu receptor na porta 443. A mesma técnica permite consultar o valor `DefaultPassword` em `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon`. Trate esses dados como segredos e não os inclua no guia publicado. O arquivo `user.txt` já é acessível como `scrawler`; não exige o pivô para IIS.
+Para uma primeira prova de execução, a macro pode ler `C:\Users\scrawler\Desktop\user.txt` com `Open ... For Input`, `Input$(LOF(...))` e enviar o conteúdo em uma requisição ao seu receptor na porta 443. A mesma técnica permite consultar o valor `DefaultPassword` em `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon`. Trate esses dados como segredos. O arquivo `user.txt` já é acessível como `scrawler`; não exige o pivô para IIS.
 
 Na sessão obtida, enumere as credenciais de `scrawler` no registro `Winlogon`, os usuários do domínio e as descrições das contas. Uma descrição divulga a senha de `Winterberry_Locksmit`; teste sua reutilização para `Krampus_Debugger`. Essa conta possui `GenericWrite` sobre `Krampus_Shadow`.
 
@@ -264,7 +264,7 @@ reg query "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon"
 whoami /all
 ```
 
-Para alcançar os serviços internos de AD, inicie um servidor Chisel com `--reverse` na sua Kali e, pela macro, execute um cliente Chisel na VM com os encaminhamentos `R:389:127.0.0.1:389` e `R:88:127.0.0.1:88`. Valide as portas locais antes de consultar LDAP e Kerberos. A conta `Krampus_Debugger` possui `GenericWrite` sobre `Krampus_Shadow`; use `pyWhisker` ou `certipy-ad shadow auto` para adicionar temporariamente uma credencial de chave e recuperar uma credencial de autenticação da segunda conta. Remova a chave após o teste. Nesta VM, o certificado do controlador estava vencido e o PKINIT retornou `KDC_ERR_PADATA_TYPE_NOSUPP`, portanto é preciso verificar o estado do certificado antes de depender desse caminho.
+Para alcançar os serviços internos de AD, inicie um servidor Chisel com `--reverse` na sua Kali e, pela macro, execute um cliente Chisel na VM com os encaminhamentos `R:389:127.0.0.1:389` e `R:88:127.0.0.1:88`. Valide as portas locais antes de consultar LDAP e Kerberos. A conta `Krampus_Debugger` possui `GenericWrite` sobre `Krampus_Shadow`; use `pyWhisker` ou `certipy-ad shadow auto` para adicionar temporariamente uma credencial de chave e recuperar uma credencial de autenticação da segunda conta. Remova a chave após o teste.
 
 **Resposta:** `THM{kra...}` (conteúdo de `C:\Users\scrawler\Desktop\user.txt`).
 
