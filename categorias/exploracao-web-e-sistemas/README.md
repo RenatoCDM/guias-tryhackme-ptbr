@@ -4,6 +4,7 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 
 | Sala | Assuntos principais |
 | --- | --- |
+| [CTF collection Vol.2](ctf-collection-vol-2.md) | Enumeração web, SQL injection, cabeçalhos HTTP, cookies, JavaScript e decodificação de dados. |
 | [Biohazard](biohazard.md) | Enumeração web, cifras e codificações, esteganografia, FTP, SSH e elevação de privilégios. |
 | [Borderlands](borderlands.md) | Git exposto, APK e Vigenère, SQLi, pivô por vsftpd e sequestro de rotas BGP. |
 | [NahamStore](nahamstore.md) | XSS, redirecionamento, CSRF, IDOR, LFI, SSRF, XXE, RCE e SQLi. |
