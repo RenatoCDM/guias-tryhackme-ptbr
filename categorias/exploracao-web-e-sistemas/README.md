@@ -39,5 +39,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [Hamlet](hamlet.md) | FTP, WebAnno, arquivos PHP em repositório, yescrypt e escape de contêiner. |
 | [Misguided Ghosts](misguided-ghosts.md) | Port knocking, XSS, injeção de comando, RSA, SMB e socket tmux. |
 | [RootMe](rootme.md) | Enumeração HTTP, bypass de extensão no upload e Python SUID. |
+| [Adventure Time](adventure-time.md) | FTP, EXIF, cifras, Spoon, steghide, SSH e Exim. |
 
 [Voltar aos guias](../../README.md)
