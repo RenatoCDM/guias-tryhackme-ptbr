@@ -10,6 +10,3 @@ Sala: [OhSINT](https://tryhackme.com/room/ohsint) · Categoria: Challenge
 4. O blog WordPress ligado ao mesmo apelido menciona a viagem de férias. Inspecione o código-fonte da página, inclusive texto oculto por CSS, para localizar a senha da última pergunta. Não tente usá-la para entrar em outros serviços.
 5. Compare cada evidência à pergunta correspondente antes do envio. A atualização da sala em fevereiro de 2024 alterou parte do desafio, então guias antigos podem ter respostas desatualizadas.
 
-## Validação desta execução
-
-O apelido e as coordenadas foram observados diretamente no EXIF da imagem fornecida. Os dados restantes foram conferidos com o [guia de Kevin Ovitz](https://kevinovitz.github.io/TryHackMe_Writeups/ohsint/ohsint/) e o [relato de Aditya Samarth](https://medium.com/@aditya.samarth/ohsint-tryhackme-writeup-0c41caa3499c). Todas as sete respostas foram aceitas na conta CheaterExposed: **100% e 210 pontos**. Esta sala não precisou de Lab Machine nem de AttackBox. O guia omite respostas completas.
