@@ -42,5 +42,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [Adventure Time](adventure-time.md) | FTP, EXIF, cifras, Spoon, steghide, SSH e Exim. |
 | [Clocky](clocky.md) | Token de reset por horário, SSRF, MySQL e hashes de senha. |
 | [Watcher](watcher.md) | LFI, FTP, cron, importação Python e chave SSH em backup. |
+| [Basic Pentesting](basic-pentesting.md) | Enumeração web e SMB, Hydra, SSH e John para chave privada. |
 
 [Voltar aos guias](../../README.md)
