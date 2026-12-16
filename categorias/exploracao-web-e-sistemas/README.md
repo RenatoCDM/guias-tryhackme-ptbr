@@ -31,5 +31,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [UltraTech](ultratech.md) | API Node.js, injeção de comandos, SQLite, hash, SSH e Docker. |
 | [Nax](nax.md) | Elementos químicos, Piet, Nagios XI e execução remota autenticada. |
 | [Retro](retro.md) | IIS, WordPress, RDP, credencial em comentário e elevação no Windows. |
+| [Sweettooth Inc.](sweettooth-inc.md) | InfluxDB, JWT com segredo vazio, Docker API e acesso ao disco do host. |
 
 [Voltar aos guias](../../README.md)
