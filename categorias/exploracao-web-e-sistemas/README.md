@@ -45,5 +45,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [Basic Pentesting](basic-pentesting.md) | Enumeração web e SMB, Hydra, SSH e John para chave privada. |
 | [tomghost](tomghost.md) | Ghostcat no AJP, GPG, SSH e sudo/zip. |
 | [Unstable Twin](unstable-twin.md) | API, injeção SQL em SQLite, notas, esteganografia e Base62. |
+| [Anonymous](anonymous.md) | FTP anônimo, script agendado, SMB e elevação via SUID/env. |
 
 [Voltar aos guias](../../README.md)
