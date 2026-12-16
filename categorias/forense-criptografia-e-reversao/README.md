@@ -32,5 +32,6 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 | [Investigating Windows](investigating-windows.md) | Análise de contas, tarefas, eventos de segurança, webshell, firewall e arquivo hosts. |
 | [Investigating Windows 3.x](investigating-windows-3.md) | Autoruns, Sysmon, payload PowerShell, Procmon, cadeia de impressão e injeção de processo. |
 | [Crack the hash](crack-the-hash.md) | Identificação de hashes, Rockyou, regras, bcrypt e sal. |
+| [Reversing ELF](reversing-elf.md) | Oito binários, strings, Base64, GDB, LD_PRELOAD e comparações. |
 
 [Voltar aos guias](../../README.md)

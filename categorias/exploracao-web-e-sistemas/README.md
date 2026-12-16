@@ -27,5 +27,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [M4tr1x: Exit Denied](m4tr1x-exit-denied.md) | MyBB, GPG, MySQL, SSH-TOTP, SUID Pandoc e provas locais. |
 | [Couch](couch.md) | CouchDB exposto, credenciais em JSON, SSH e API Docker local. |
 | [One Piece](one-piece.md) | FTP anônimo, esteganografia, pistas web, cookies, decodificação e sudo/less. |
+| [Tokyo Ghoul](tokyo-ghoul.md) | FTP anônimo, steghide, Morse, LFI, John e escape de Python. |
 
 [Voltar aos guias](../../README.md)
