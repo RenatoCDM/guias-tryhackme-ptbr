@@ -21,6 +21,7 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [Borderlands](borderlands.md) | Git exposto, APK e Vigenère, SQLi, pivô por vsftpd e sequestro de rotas BGP. |
 | [NahamStore](nahamstore.md) | XSS, redirecionamento, CSRF, IDOR, LFI, SSRF, XXE, RCE e SQLi. |
 | [You're in a cave](youre-in-a-cave.md) | XXE, desserialização Java, SSH, GPG, escalada de privilégios e escape de contêiner. |
+| [Crocc Crew](crocc-crew.md) | SMB, LDAP, Kerberoasting, delegação Kerberos, DCSync e WinRM. |
 | [Dotwut's ModelForge](dotwuts-modelforge.md) | PickleScan, desserialização Python, escape de contêiner por hooks e escalada via sudo/rsync. |
 | [Rubber Stamp](rubber-stamp.md) | IIS, exposição de machineKey, ViewState, AD CS e ESC1. |
 | [GoldenEye](goldeneye.md) | Enumeração web e POP3, Moodle, injeção em Aspell e elevação local via OverlayFS. |
