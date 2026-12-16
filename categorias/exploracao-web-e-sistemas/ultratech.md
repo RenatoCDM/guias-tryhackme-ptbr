@@ -1,0 +1,19 @@
+# UltraTech
+
+- Sala: [TryHackMe — UltraTech](https://tryhackme.com/room/ultratech1)
+- Categoria: exploração web e sistemas
+- Técnicas: enumeração, injeção de comandos em API, SQLite, hash e grupo Docker.
+
+Inicie somente a Lab Machine e use a Kali local conectada à VPN. Varra todas as portas TCP com `nmap -sC -sV -p- <IP>`; investigue também os serviços em portas não padrão. A aplicação web usa uma API REST em Node.js. Leia o JavaScript servido ao navegador e conte as rotas da API realmente chamadas pela interface.
+
+Teste os parâmetros da rota de diagnóstico da API com entradas simples e observe a saída. A construção insegura de um comando do sistema permite injeção por substituição de comando. Use-a para listar arquivos e ler o banco SQLite deixado no servidor. O banco contém hashes de usuários; identifique o formato e recupere a senha com uma wordlist. Entre por SSH na conta correspondente.
+
+No shell, `id` revela associação ao grupo `docker`. Liste as imagens locais com `docker images` e monte `/` do host dentro de um contêiner temporário, preferencialmente só para leitura:
+
+```sh
+docker run --rm -v /:/mnt:ro <IMAGEM_LOCAL> cat /mnt/root/.ssh/id_rsa
+```
+
+A pergunta final pede apenas o prefixo da chave, não a chave completa. Não copie a chave para o guia ou para outros sistemas. Encerre a Lab Machine após confirmar 100%.
+
+Nesta rodada, as respostas foram aceitas na sala; a cadeia técnica foi conferida com o [relato de UltraTech](https://benheater.com/tryhackme-ultratech/), sem reexecutar cada etapa de exploração.
