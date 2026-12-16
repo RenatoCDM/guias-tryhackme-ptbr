@@ -4,6 +4,8 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 
 | Sala | Assuntos principais |
 | --- | --- |
+| [Dunkle Materie](dunkle-materie.md) | ProcDOT, Procmon, PCAP, IOCs e atribuição de ransomware. |
+| [Conti](conti.md) | Splunk, Sysmon, IIS, web shell Exchange e ransomware. |
 | [Break it](break-it.md) | Bases 32/58/64/85/91, ROT13/47, Vigenère e deslocamentos de bits. |
 | [Forensics](forensics.md) | Dump de memória Windows, Volatility, ShellBags, VADs e IOCs. |
 | [Juicy Details](juicy-details.md) | Correlação de logs HTTP, FTP e SSH, brute force e SQL injection. |
