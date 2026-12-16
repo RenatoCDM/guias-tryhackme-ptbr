@@ -37,5 +37,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [dogcat](dogcat.md) | LFI, log poisoning, sudo/env e escape de contêiner via backup. |
 | [Archangel](archangel.md) | Hospedagem virtual, LFI, log poisoning, cron e PATH hijacking. |
 | [Hamlet](hamlet.md) | FTP, WebAnno, arquivos PHP em repositório, yescrypt e escape de contêiner. |
+| [Misguided Ghosts](misguided-ghosts.md) | Port knocking, XSS, injeção de comando, RSA, SMB e socket tmux. |
 
 [Voltar aos guias](../../README.md)
