@@ -26,5 +26,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [GoldenEye](goldeneye.md) | Enumeração web e POP3, Moodle, injeção em Aspell e elevação local via OverlayFS. |
 | [M4tr1x: Exit Denied](m4tr1x-exit-denied.md) | MyBB, GPG, MySQL, SSH-TOTP, SUID Pandoc e provas locais. |
 | [Couch](couch.md) | CouchDB exposto, credenciais em JSON, SSH e API Docker local. |
+| [One Piece](one-piece.md) | FTP anônimo, esteganografia, pistas web, cookies, decodificação e sudo/less. |
 
 [Voltar aos guias](../../README.md)
