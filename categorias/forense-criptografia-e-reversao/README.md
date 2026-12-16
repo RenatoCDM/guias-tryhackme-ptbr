@@ -4,6 +4,7 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 
 | Sala | Assuntos principais |
 | --- | --- |
+| [Juicy Details](juicy-details.md) | Correlação de logs HTTP, FTP e SSH, brute force e SQL injection. |
 | [Sakura Room](sakura-room.md) | OSINT em SVG, PGP, histórico Git, blockchain, Wi-Fi e geolocalização. |
 | [h4cked](h4cked.md) | PCAP, FTP, shell reverso PHP e escalada Linux. |
 | [Crack The Hash Level 2](crack-the-hash-level-2.md) | Identificação de hashes, wordlists temáticas, regras de mutação, John e Hashcat. |
