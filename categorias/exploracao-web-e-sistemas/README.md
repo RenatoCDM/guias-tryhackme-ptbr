@@ -49,5 +49,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [kiba](kiba.md) | Kibana, prototype pollution, CVE-2019-7609 e capabilities. |
 | [Lian_Yu](lian-yu.md) | Diretórios web, Base58, FTP, esteganografia, SSH e pkexec. |
 | [ConvertMyVideo](convertmyvideo.md) | Injeção de comando em `yt_url`, Basic Auth e cron gravável. |
+| [Looking Glass](looking-glass.md) | Busca binária espelhada, Vigenère, cron no reboot, pivô entre usuários e sudo por host. |
 
 [Voltar aos guias](../../README.md)
