@@ -50,5 +50,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [Lian_Yu](lian-yu.md) | Diretórios web, Base58, FTP, esteganografia, SSH e pkexec. |
 | [ConvertMyVideo](convertmyvideo.md) | Injeção de comando em `yt_url`, Basic Auth e cron gravável. |
 | [Looking Glass](looking-glass.md) | Busca binária espelhada, Vigenère, cron no reboot, pivô entre usuários e sudo por host. |
+| [Ninja Skills](ninja-skills.md) | Busca de arquivos, metadados, regex IPv4, SHA-1 e permissões Linux. |
 
 [Voltar aos guias](../../README.md)
