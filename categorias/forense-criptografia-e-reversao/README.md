@@ -4,6 +4,7 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 
 | Sala | Assuntos principais |
 | --- | --- |
+| [PWN101](pwn101.md) | Buffer overflow, format string, canário, PIE, GOT, libc e ROP. |
 | [JVM Reverse Engineering](jvm-reverse-engineering.md) | Bytecode Java, pilha JVM, javap, ASM e ofuscação. |
 | [Dunkle Materie](dunkle-materie.md) | ProcDOT, Procmon, PCAP, IOCs e atribuição de ransomware. |
 | [Conti](conti.md) | Splunk, Sysmon, IIS, web shell Exchange e ransomware. |
