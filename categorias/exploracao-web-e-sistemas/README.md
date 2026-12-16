@@ -24,5 +24,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [Dotwut's ModelForge](dotwuts-modelforge.md) | PickleScan, desserialização Python, escape de contêiner por hooks e escalada via sudo/rsync. |
 | [Rubber Stamp](rubber-stamp.md) | IIS, exposição de machineKey, ViewState, AD CS e ESC1. |
 | [GoldenEye](goldeneye.md) | Enumeração web e POP3, Moodle, injeção em Aspell e elevação local via OverlayFS. |
+| [M4tr1x: Exit Denied](m4tr1x-exit-denied.md) | MyBB, GPG, MySQL, SSH-TOTP, SUID Pandoc e provas locais. |
 
 [Voltar aos guias](../../README.md)
