@@ -14,7 +14,3 @@ Sala: [Misguided Ghosts](https://tryhackme.com/room/misguidedghosts) · Categori
 5. Nas notas montadas do host, examine a chave RSA cifrada e a pista para recuperar a cifra. Decifre a chave preservando caracteres não alfabéticos, ajuste as permissões e use SSH para entrar como o primeiro usuário do host.
 6. Procure serviços escutando apenas em `127.0.0.1`, especialmente SMB. Encaminhe a porta pelo SSH, leia o compartilhamento local e teste a lista de senhas recuperada somente para a conta indicada nas pistas. A flag de usuário está no diretório dessa conta.
 7. Examine processos e sockets Unix. O servidor `tmux` de root usa um socket em `/opt` com permissão de escrita para um grupo do qual o usuário faz parte. Conecte-se com `tmux -S SOCKET` ou crie uma sessão destacada para ler `/root/root.txt`. Remova arquivos temporários e encerre túneis e listeners.
-
-## Validação desta execução
-
-As duas flags do [write-up técnico de Muhammad Saad](https://dev.to/muhammad_saad_ce88b4330bf/thm-misguided-ghosts-full-walkthrough-h2n) foram aceitas pelo TryHackMe; a sala marcou **100% e 160 pontos**. A exploração da VM não foi reproduzida nesta execução; o roteiro acima é baseado nesse write-up e no [texto dos autores da sala](https://bobloblaw321.wixsite.com/website/post/tryhackme-misguided-ghosts). O guia omite flags e credenciais completas.

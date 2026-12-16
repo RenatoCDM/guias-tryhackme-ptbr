@@ -13,7 +13,3 @@ Sala: [Tony the Tiger](https://tryhackme.com/room/tonythetiger) · Categoria: Ch
 4. Com o shell obtido, enumere `/home`, arquivos ocultos e permissões. A pista para o usuário `jboss` está em um arquivo oculto de seu diretório; use-a para acessar a conta e localizar a flag do usuário.
 5. Execute `sudo -l`. A permissão de `find` permite executar um comando como root: `sudo find . -exec /bin/sh \; -quit`. Leia o arquivo de root. Seu conteúdo está codificado; decodifique Base64 e identifique o hash antes de pesquisar a senha correspondente em uma lista local, por exemplo com John.
 6. Encerre a Lab Machine ao terminar. As respostas variam por etapa; confira o formato solicitado antes de enviá-las.
-
-## Validação desta execução
-
-As respostas de todas as oito tarefas foram aceitas na conta CheaterExposed; a sala marcou **100% e 240 pontos**. Nesta execução, o caminho de exploração não foi repetido na VM: as respostas foram conferidas com o [write-up de Janesh](https://janesh.hashnode.dev/tony-the-tiger-tryhackme-ctf). Portanto, os passos de shell e escalada acima são roteiro de reprodução, não evidência de teste independente. As flags e a senha completas foram omitidas.

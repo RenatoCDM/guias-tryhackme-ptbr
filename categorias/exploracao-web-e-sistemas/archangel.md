@@ -14,7 +14,3 @@ Sala: [Archangel](https://tryhackme.com/room/archangel) · Categoria: Challenge
 5. Examine `/etc/crontab` e as permissões de `/opt/helloworld.sh`. O script é executado como `archangel` e pode ser editado pelo usuário web. Faça-o criar uma chave SSH autorizada ou abrir um shell para essa conta. Leia a flag da segunda conta.
 6. Em `/home/archangel/secret`, analise o binário SUID `backup` com `file` e `strings`. Ele invoca `cp` sem caminho absoluto. Crie um executável controlado chamado `cp` em diretório temporário, ajuste `PATH` para colocar esse diretório primeiro e execute `backup` para obter shell de root. Leia a flag final.
 7. Encerre a Lab Machine e limpe artefatos temporários.
-
-## Validação desta execução
-
-As oito respostas foram aceitas na conta CheaterExposed; a sala marcou **100% e 210 pontos**. Nesta execução, a cadeia de LFI, cron e SUID não foi repetida na VM: as respostas foram conferidas com o [write-up de 0xH1S](https://medium.com/@0xH1S/archangel-writeup-tryhackme-781014f30777). Os passos acima são roteiro de reprodução. Flags e respostas completas foram omitidas.

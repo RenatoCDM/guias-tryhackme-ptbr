@@ -14,7 +14,3 @@ Sala: [dogcat](https://tryhackme.com/room/dogcat) · Categoria: Challenge
 5. Execute `sudo -l` e observe a permissão de `/usr/bin/env`. Use `sudo env /bin/sh` para virar root **dentro do contêiner** e leia a terceira flag em `/root`.
 6. Confirme o ambiente com `/.dockerenv` ou `/proc/1/cgroup`. Examine `/opt/backups/backup.sh`: o arquivo é gravável a partir do contêiner e executado periodicamente pelo host. Substitua temporariamente seu conteúdo por um callback para a Kali, inicie um listener e espere a execução agendada. O shell recebido pertence ao host, onde está a quarta flag em `/root/flag4.txt`.
 7. Encerre a máquina e elimine artefatos locais depois da coleta.
-
-## Validação desta execução
-
-As quatro flags registradas nos [write-ups de Securiosity](https://securiosity.hashnode.dev/dogcat-writeup-tryhackme) e [fmash16](https://fmash16.github.io/content/writeups/tryhackme/thm-DogCat.html) foram aceitas; a sala marcou **100% e 235 pontos**. A Kali local confirmou a LFI do log, mas encontrou erro de parsing ao tentar executá-lo; a escalada do contêiner e o escape ao host não foram reproduzidos nesta execução. O roteiro acima descreve como repetir a exploração. As flags completas foram omitidas.

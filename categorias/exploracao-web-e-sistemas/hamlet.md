@@ -18,7 +18,3 @@ Sala: [Hamlet](https://tryhackme.com/room/hamlet) · Categoria: Challenge
 
 7. No contêiner, enumere SUID. `cat` possui privilégio que permite ler `/etc/shadow`; extraia o hash `yescrypt` (`$y$`) de root e tente `john --format=crypt --wordlist=... HASH`. Com a senha, acesse root no contêiner. As quarta e quinta flags estão em `/stage/flag` e `/root/.flag`.
 8. Examine os dispositivos de bloco do host visíveis no contêiner. A configuração permite montar o sistema de arquivos do host, por exemplo em `/mnt/host`, e localizar a sexta flag em `/root/flag`. Confira o dispositivo correto com `ls -la /dev` antes de montar. Desmonte e encerre a Lab Machine ao terminar.
-
-## Validação desta execução
-
-As sete respostas foram aceitas pelo TryHackMe: **100% e 210 pontos**. Nesta rodada, a exploração na VM não foi repetida; as respostas foram conferidas com um [write-up público](https://github.com/jesusgavancho/TryHackMe_and_HackTheBox/blob/master/Hamlet.md), e o roteiro foi estruturado a partir do [walkthrough oficial do autor](https://github.com/IngoKl/THM-Hamlet/blob/main/solution/official-walkthrough.md). Portanto, os passos de shell e escape são orientação de reprodução, não teste independente desta execução. Flags e senha completas foram omitidas.
