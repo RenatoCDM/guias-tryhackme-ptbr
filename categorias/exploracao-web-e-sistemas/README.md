@@ -4,6 +4,7 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 
 | Sala | Assuntos principais |
 | --- | --- |
+| [Easy Peasy](easy-peasy.md) | Enumeração de duas portas web, Base64/62, steganografia, SSH e cron. |
 | [Brute It](brute-it.md) | Login web, Hydra, chave SSH, John e leitura privilegiada com sudo. |
 | [Agent Sudo](agent-sudo.md) | User-Agent, FTP, ZIP em PNG, steghide, SSH e sudo. |
 | [Anthem](anthem.md) | Umbraco, pistas em HTML, RDP e permissões NTFS. |
