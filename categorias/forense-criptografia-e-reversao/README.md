@@ -36,5 +36,6 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 | [Recovery](recovery.md) | Resposta a incidente Linux, cron, persistência, biblioteca alterada e reversão de XOR. |
 | [OhSINT](ohsint.md) | EXIF, correlação de perfis, WiGLE e código-fonte web. |
 | [Breaking RSA](breaking-rsa.md) | Chave RSA pública, fatoração de Fermat e reconstrução da chave privada. |
+| [Profiles](profiles.md) | Volatility 3, histórico Bash, page cache, sockets e cron. |
 
 [Voltar aos guias](../../README.md)
