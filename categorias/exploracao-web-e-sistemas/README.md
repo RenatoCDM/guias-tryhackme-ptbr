@@ -46,5 +46,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [tomghost](tomghost.md) | Ghostcat no AJP, GPG, SSH e sudo/zip. |
 | [Unstable Twin](unstable-twin.md) | API, injeção SQL em SQLite, notas, esteganografia e Base62. |
 | [Anonymous](anonymous.md) | FTP anônimo, script agendado, SMB e elevação via SUID/env. |
+| [kiba](kiba.md) | Kibana, prototype pollution, CVE-2019-7609 e capabilities. |
 
 [Voltar aos guias](../../README.md)
