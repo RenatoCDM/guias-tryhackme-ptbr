@@ -37,5 +37,6 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 | [OhSINT](ohsint.md) | EXIF, correlação de perfis, WiGLE e código-fonte web. |
 | [Breaking RSA](breaking-rsa.md) | Chave RSA pública, fatoração de Fermat e reconstrução da chave privada. |
 | [Profiles](profiles.md) | Volatility 3, histórico Bash, page cache, sockets e cron. |
+| [Directory](directory.md) | PCAP de Active Directory, AS-REP roast e WinRM selado por NTLM. |
 
 [Voltar aos guias](../../README.md)
