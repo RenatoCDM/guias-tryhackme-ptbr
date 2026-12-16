@@ -4,6 +4,7 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 
 | Sala | Assuntos principais |
 | --- | --- |
+| [Poster](poster.md) | PostgreSQL exposto, módulos Metasploit, leitura de arquivos e sudo. |
 | [Easy Peasy](easy-peasy.md) | Enumeração de duas portas web, Base64/62, steganografia, SSH e cron. |
 | [Brute It](brute-it.md) | Login web, Hydra, chave SSH, John e leitura privilegiada com sudo. |
 | [Agent Sudo](agent-sudo.md) | User-Agent, FTP, ZIP em PNG, steghide, SSH e sudo. |
