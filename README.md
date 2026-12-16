@@ -16,6 +16,7 @@ Este repositório ajuda pessoas no Brasil a resolver as tarefas das salas do Try
 - [New Year](series/new-year/README.md) - desafios independentes de exploração do módulo New Year.
 - [TryHack3M Special](series/tryhack3m-special/README.md) - desafios do módulo comemorativo de três milhões de usuários do TryHackMe.
 - [Azure Security Challenges (Defending Azure)](series/azure-security-challenges/README.md) - guias dos desafios práticos de investigação e exploração em Azure.
+- [SuitGuy](series/suitguy/README.md) - desafios de exploração web, binários e deslocamento por uma rede interna.
 - [Exploração web e sistemas](categorias/exploracao-web-e-sistemas/README.md) - guias de salas independentes sobre exploração de aplicações, sistemas e contêineres.
 - [Forense, criptografia e engenharia reversa](categorias/forense-criptografia-e-reversao/README.md) - guias de desafios com arquivos de rede, esteganografia, cifras e análise de programas.
 
