@@ -33,5 +33,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [Retro](retro.md) | IIS, WordPress, RDP, credencial em comentário e elevação no Windows. |
 | [Sweettooth Inc.](sweettooth-inc.md) | InfluxDB, JWT com segredo vazio, Docker API e acesso ao disco do host. |
 | [Tony the Tiger](tony-the-tiger.md) | JBoss, desserialização Java, CVE-2015-7501, `sudo find` e hash. |
+| [WordPress: CVE-2021-29447](wordpress-cve-2021-29447.md) | XXE em WAV, `wp-config.php`, MySQL, phpass e plugin. |
 
 [Voltar aos guias](../../README.md)
