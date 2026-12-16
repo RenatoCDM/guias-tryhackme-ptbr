@@ -4,6 +4,7 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 
 | Sala | Assuntos principais |
 | --- | --- |
+| [Mnemonic](mnemonic.md) | FTP, ZIP e SSH, Base64, senha em imagem e execução privilegiada em Python. |
 | [Simple CTF](simple-ctf.md) | CMS Made Simple, SQL injection, quebra de hash, SSH e sudo/Vim. |
 | [Boiler CTF](boiler-ctf.md) | FTP anônimo, Joomla, credenciais em backup, SSH e SUID find. |
 | [RazorBlack](razorblack.md) | NFS, Kerberos, WinRM, SeBackupPrivilege e extração de hives. |
