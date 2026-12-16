@@ -30,5 +30,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [Tokyo Ghoul](tokyo-ghoul.md) | FTP anônimo, steghide, Morse, LFI, John e escape de Python. |
 | [UltraTech](ultratech.md) | API Node.js, injeção de comandos, SQLite, hash, SSH e Docker. |
 | [Nax](nax.md) | Elementos químicos, Piet, Nagios XI e execução remota autenticada. |
+| [Retro](retro.md) | IIS, WordPress, RDP, credencial em comentário e elevação no Windows. |
 
 [Voltar aos guias](../../README.md)
