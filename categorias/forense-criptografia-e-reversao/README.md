@@ -34,5 +34,6 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 | [Crack the hash](crack-the-hash.md) | Identificação de hashes, Rockyou, regras, bcrypt e sal. |
 | [Reversing ELF](reversing-elf.md) | Oito binários, strings, Base64, GDB, LD_PRELOAD e comparações. |
 | [Recovery](recovery.md) | Resposta a incidente Linux, cron, persistência, biblioteca alterada e reversão de XOR. |
+| [OhSINT](ohsint.md) | EXIF, correlação de perfis, WiGLE e código-fonte web. |
 
 [Voltar aos guias](../../README.md)
