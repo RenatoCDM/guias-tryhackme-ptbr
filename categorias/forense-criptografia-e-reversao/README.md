@@ -41,5 +41,6 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 | [Mayhem](mayhem.md) | PCAP, agente Havoc Demon, AES-CTR e reconstrução de comandos C2. |
 | [REloaded](reloaded.md) | PE, strings, Ghidra, salto condicional, XOR e análise de memória. |
 | [Event Horizon](event-horizon.md) | PCAP, POP3/SMTP, dump de PowerShell e decifração de tráfego Covenant. |
+| [Block](block.md) | PCAP SMB3, dump LSASS, NTLMv2 e decifração AES-GCM. |
 
 [Voltar aos guias](../../README.md)
