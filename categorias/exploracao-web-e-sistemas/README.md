@@ -47,5 +47,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [Unstable Twin](unstable-twin.md) | API, injeção SQL em SQLite, notas, esteganografia e Base62. |
 | [Anonymous](anonymous.md) | FTP anônimo, script agendado, SMB e elevação via SUID/env. |
 | [kiba](kiba.md) | Kibana, prototype pollution, CVE-2019-7609 e capabilities. |
+| [Lian_Yu](lian-yu.md) | Diretórios web, Base58, FTP, esteganografia, SSH e pkexec. |
 
 [Voltar aos guias](../../README.md)
