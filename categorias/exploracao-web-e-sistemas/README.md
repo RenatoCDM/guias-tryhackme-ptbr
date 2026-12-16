@@ -44,5 +44,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [Watcher](watcher.md) | LFI, FTP, cron, importação Python e chave SSH em backup. |
 | [Basic Pentesting](basic-pentesting.md) | Enumeração web e SMB, Hydra, SSH e John para chave privada. |
 | [tomghost](tomghost.md) | Ghostcat no AJP, GPG, SSH e sudo/zip. |
+| [Unstable Twin](unstable-twin.md) | API, injeção SQL em SQLite, notas, esteganografia e Base62. |
 
 [Voltar aos guias](../../README.md)
