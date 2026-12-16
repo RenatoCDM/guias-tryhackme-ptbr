@@ -29,5 +29,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [One Piece](one-piece.md) | FTP anônimo, esteganografia, pistas web, cookies, decodificação e sudo/less. |
 | [Tokyo Ghoul](tokyo-ghoul.md) | FTP anônimo, steghide, Morse, LFI, John e escape de Python. |
 | [UltraTech](ultratech.md) | API Node.js, injeção de comandos, SQLite, hash, SSH e Docker. |
+| [Nax](nax.md) | Elementos químicos, Piet, Nagios XI e execução remota autenticada. |
 
 [Voltar aos guias](../../README.md)
