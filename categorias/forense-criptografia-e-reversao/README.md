@@ -39,5 +39,6 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 | [Profiles](profiles.md) | Volatility 3, histórico Bash, page cache, sockets e cron. |
 | [Directory](directory.md) | PCAP de Active Directory, AS-REP roast e WinRM selado por NTLM. |
 | [Mayhem](mayhem.md) | PCAP, agente Havoc Demon, AES-CTR e reconstrução de comandos C2. |
+| [REloaded](reloaded.md) | PE, strings, Ghidra, salto condicional, XOR e análise de memória. |
 
 [Voltar aos guias](../../README.md)
