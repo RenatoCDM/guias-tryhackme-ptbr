@@ -31,5 +31,6 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 | [Investigating Windows 2.0](investigating-windows-2.md) | Persistência no registro, tarefas e WMI, Procmon, Loki e criação de regra YARA. |
 | [Investigating Windows](investigating-windows.md) | Análise de contas, tarefas, eventos de segurança, webshell, firewall e arquivo hosts. |
 | [Investigating Windows 3.x](investigating-windows-3.md) | Autoruns, Sysmon, payload PowerShell, Procmon, cadeia de impressão e injeção de processo. |
+| [Crack the hash](crack-the-hash.md) | Identificação de hashes, Rockyou, regras, bcrypt e sal. |
 
 [Voltar aos guias](../../README.md)
