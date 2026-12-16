@@ -4,6 +4,8 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 
 | Sala | Assuntos principais |
 | --- | --- |
+| [RazorBlack](razorblack.md) | NFS, Kerberos, WinRM, SeBackupPrivilege e extração de hives. |
+| [CyberCrafted](cybercrafted.md) | Virtual hosts, SQLi, hash SHA-1, plugin Minecraft, SSH e GNU Screen. |
 | [CMSpit](cmspit.md) | Cockpit CMS, injeção NoSQL, MongoDB, ExifTool e DJVU. |
 | [Poster](poster.md) | PostgreSQL exposto, módulos Metasploit, leitura de arquivos e sudo. |
 | [Easy Peasy](easy-peasy.md) | Enumeração de duas portas web, Base64/62, steganografia, SSH e cron. |
