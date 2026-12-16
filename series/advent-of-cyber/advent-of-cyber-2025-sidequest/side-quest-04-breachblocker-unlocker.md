@@ -38,7 +38,7 @@ sqlite3 hopflix.db 'SELECT email,length(password_hash) FROM users;'
 O campo `password_hash` reúne vários hashes SHA-1 de 40 caracteres: cada trecho representa um caractere da senha, calculado com várias iterações. O código da aplicação sugere 5.000 iterações, mas a base obtida no laboratório corresponde a 1.000. Para recuperar os caracteres por comparação local, use o [script que criamos para esta sala](scripts/recuperar_senha_hopflix.py):
 
 ```bash
-git clone https://github.com/RenatoCDM/guias-tryhackme-ptbr.git
+git clone https://github.com/RenatoCDM/guias-tryhackme-ptbr-publico.git
 python3 guias-tryhackme-ptbr/series/advent-of-cyber/advent-of-cyber-2025-sidequest/scripts/recuperar_senha_hopflix.py hopflix.db
 ```
 

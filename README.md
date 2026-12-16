@@ -46,7 +46,7 @@ Este repositório não é afiliado ao TryHackMe.
 
 ## Comunidade e contribuições
 
-Sugestões e correções são bem-vindas por meio dos [relatos](https://github.com/RenatoCDM/guias-tryhackme-ptbr/issues). Leia [Como contribuir](CONTRIBUTING.md) e o [Código de conduta](CODE_OF_CONDUCT.md) antes de participar. Somente o proprietário publica alterações na ramificação `main`; abrir um relato ou uma proposta de alteração não concede acesso de escrita ao repositório.
+Sugestões e correções são bem-vindas por meio dos [relatos](https://github.com/RenatoCDM/guias-tryhackme-ptbr-publico/issues). Leia [Como contribuir](CONTRIBUTING.md) e o [Código de conduta](CODE_OF_CONDUCT.md) antes de participar. Somente o proprietário publica alterações na ramificação `main`; abrir um relato ou uma proposta de alteração não concede acesso de escrita ao repositório.
 
 Para relatar uma falha em um script, consulte a [Política de segurança](SECURITY.md). Barreiras de leitura podem ser relatadas conforme a [Declaração de acessibilidade](ACCESSIBILITY.md).
 
