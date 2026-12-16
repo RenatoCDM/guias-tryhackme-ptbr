@@ -32,5 +32,6 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 | [Nax](nax.md) | Elementos químicos, Piet, Nagios XI e execução remota autenticada. |
 | [Retro](retro.md) | IIS, WordPress, RDP, credencial em comentário e elevação no Windows. |
 | [Sweettooth Inc.](sweettooth-inc.md) | InfluxDB, JWT com segredo vazio, Docker API e acesso ao disco do host. |
+| [Tony the Tiger](tony-the-tiger.md) | JBoss, desserialização Java, CVE-2015-7501, `sudo find` e hash. |
 
 [Voltar aos guias](../../README.md)
