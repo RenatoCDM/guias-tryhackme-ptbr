@@ -4,6 +4,7 @@ Guias de salas independentes sobre exploração de aplicações, serviços, sist
 
 | Sala | Assuntos principais |
 | --- | --- |
+| [CMSpit](cmspit.md) | Cockpit CMS, injeção NoSQL, MongoDB, ExifTool e DJVU. |
 | [Poster](poster.md) | PostgreSQL exposto, módulos Metasploit, leitura de arquivos e sudo. |
 | [Easy Peasy](easy-peasy.md) | Enumeração de duas portas web, Base64/62, steganografia, SSH e cron. |
 | [Brute It](brute-it.md) | Login web, Hydra, chave SSH, John e leitura privilegiada com sudo. |
