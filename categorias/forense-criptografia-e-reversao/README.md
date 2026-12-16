@@ -33,5 +33,6 @@ Guias de salas que combinam análise de artefatos, decodificação de dados e es
 | [Investigating Windows 3.x](investigating-windows-3.md) | Autoruns, Sysmon, payload PowerShell, Procmon, cadeia de impressão e injeção de processo. |
 | [Crack the hash](crack-the-hash.md) | Identificação de hashes, Rockyou, regras, bcrypt e sal. |
 | [Reversing ELF](reversing-elf.md) | Oito binários, strings, Base64, GDB, LD_PRELOAD e comparações. |
+| [Recovery](recovery.md) | Resposta a incidente Linux, cron, persistência, biblioteca alterada e reversão de XOR. |
 
 [Voltar aos guias](../../README.md)
