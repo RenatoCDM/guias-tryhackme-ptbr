@@ -44,7 +44,7 @@ ffuf -u "http://$IP:3000/FUZZ" \
 curl -s "http://$IP:3000/<ROTA_ADMIN>" | grep -i -E 'github|arctic|design'
 ```
 
-**Respostas:** `/Sy...` (caminho); `def...` (senha); `Egg...` (palavra da mensagem).
+**Respostas:** `/sys...` (caminho); `def...` (senha); `Egg...` (palavra da mensagem).
 
 ## Dia 3 - Evil Elf
 
