@@ -11,6 +11,7 @@ As Side Quests são desafios opcionais do [Advent of Cyber 2026](https://tryhack
 | Side Quest 5 | [Silent Night](side-quest-05-silent-night.md) | Perícia de memória e PCAP, carregamento de DLL, fatoração RSA, decifração TLS e RC4 |
 | Side Quest 6 | [The Matryoshka](side-quest-06-the-matryoshka.md) | SSTI, FTP e travessia de caminho, desserialização YAML, shell restrito, pivotagem por SSH e escape do perfil AppArmor |
 | Side Quest 7 | [Peak 404](side-quest-07-peak-404.md) | Normalização Unicode, extensão de comprimento MD5, SQLi em GPX, protocolo MST1, corrida de PID, symlink e UAF no Key Lock |
+| Side Quest 8 | [The Stream](side-quest-08-the-stream.md) | Injeção de prompt, OIDC federado, histórico do Azure, Azure DevOps, confiança entre nuvens, perícia em EBS e AES-256-CBC |
 
 As demais missões serão adicionadas conforme forem liberadas e resolvidas.
 
