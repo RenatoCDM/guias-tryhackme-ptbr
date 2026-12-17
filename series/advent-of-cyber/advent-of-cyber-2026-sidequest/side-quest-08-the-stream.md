@@ -1,6 +1,6 @@
 # Side Quest 8 - The Stream
 
-Guia da Side Quest 8, **The Stream**, do Advent of Cyber 2026. A cadeia começa no rastreador de problemas do Stream Works, passa por uma identidade federada no Azure e por um acesso temporário de prestador de serviço no Azure DevOps, cruza uma relação de confiança com a AWS e termina na recuperação do livro de registros da cidade. Use uma Kali local conectada à VPN do TryHackMe. Os identificadores de recursos e os tokens abaixo devem vir da sua própria instância; as flags completas não aparecem neste guia.
+Guia da [Side Quest 8: The Stream](https://tryhackme.com/room/sq8-the-stream-z3rx), do Advent of Cyber 2026. A cadeia começa no rastreador de problemas do Stream Works, passa por uma identidade federada no Azure e por um acesso temporário de prestador de serviço no Azure DevOps, cruza uma relação de confiança com a AWS e termina na recuperação do livro de registros da cidade. Use uma Kali local conectada à VPN do TryHackMe. Os identificadores de recursos e os tokens abaixo devem vir da sua própria instância; as flags completas não aparecem neste guia.
 
 Ferramentas usadas: `curl`, `jq`, Python 3, AWS CLI, `debugfs` (`e2fsprogs`) e o pacote Python `cryptography`. Os três scripts incluídos nesta série automatizam a troca do token temporário, a reconstrução do snapshot EBS e a recuperação do ledger. Confira as dependências antes de iniciar:
 
